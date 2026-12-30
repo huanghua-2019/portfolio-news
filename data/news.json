@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:26:42.021Z",
+  "generatedAt": "2026-12-30T01:34:16.868Z",
   "companies": [
     {
       "name": "贵州茅台",
@@ -121,13 +121,13 @@
       "nextEarnings": {
         "month": 4,
         "date": "2027-04-15",
-        "days": 107,
+        "days": 106,
         "source": "参考历史披露节奏估算（2026年报）",
         "confirmed": false
       },
-      "price": 1532,
+      "price": 1537.75,
       "priceCcy": "CNY",
-      "priceTime": "20261229161445"
+      "priceTime": "20261230093412"
     },
     {
       "name": "五粮液",
@@ -249,13 +249,13 @@
       "nextEarnings": {
         "month": 4,
         "date": "2027-04-20",
-        "days": 112,
+        "days": 111,
         "source": "参考历史披露节奏估算（2026年报）",
         "confirmed": false
       },
-      "price": 75.52,
+      "price": 75.87,
       "priceCcy": "CNY",
-      "priceTime": "20261229161445"
+      "priceTime": "20261230093415"
     },
     {
       "name": "泸州老窖",
@@ -371,13 +371,13 @@
       "nextEarnings": {
         "month": 4,
         "date": "2027-04-20",
-        "days": 112,
+        "days": 111,
         "source": "参考历史披露节奏估算（2026年报）",
         "confirmed": false
       },
-      "price": 91.23,
+      "price": 91.38,
       "priceCcy": "CNY",
-      "priceTime": "20261229161500"
+      "priceTime": "20261230093412"
     },
     {
       "name": "腾讯控股",
@@ -497,13 +497,13 @@
       "nextEarnings": {
         "month": 3,
         "date": "2027-03-20",
-        "days": 81,
+        "days": 80,
         "source": "参考历史披露节奏估算（2026年报）",
         "confirmed": false
       },
-      "price": 348.2,
+      "price": 351.2,
       "priceCcy": "HKD",
-      "priceTime": "2026/12/29 16:08:11"
+      "priceTime": "2026/12/30 09:34:15"
     },
     {
       "name": "拼多多",
@@ -623,13 +623,13 @@
       "nextEarnings": {
         "month": 3,
         "date": "2027-03-20",
-        "days": 81,
+        "days": 80,
         "source": "参考历史披露节奏估算（2026年报）",
         "confirmed": false
       },
-      "price": 88.01,
+      "price": 88.15,
       "priceCcy": "USD",
-      "priceTime": "2026-12-29 15:26:18"
+      "priceTime": "2026-12-29 16:00:01"
     },
     {
       "name": "泡泡玛特",
@@ -749,13 +749,13 @@
       "nextEarnings": {
         "month": 3,
         "date": "2027-03-20",
-        "days": 81,
+        "days": 80,
         "source": "参考历史披露节奏估算（2026年报）",
         "confirmed": false
       },
-      "price": 140.9,
+      "price": 142.3,
       "priceCcy": "HKD",
-      "priceTime": "2026/12/29 16:08:11"
+      "priceTime": "2026/12/30 09:34:15"
     },
     {
       "name": "理想汽车",
@@ -883,60 +883,30 @@
       "nextEarnings": {
         "month": 3,
         "date": "2027-03-12",
-        "days": 73,
+        "days": 72,
         "source": "参考历史披露节奏估算（2025年报于2026-03-12披露，2026年报预计2027-03）",
         "confirmed": false
       },
-      "price": 46.58,
+      "price": 47.5,
       "priceCcy": "HKD",
-      "priceTime": "2026/12/29 16:08:10"
+      "priceTime": "2026/12/30 09:34:15"
     }
   ],
   "all": [
     {
-      "title": "新京报品牌研究院发布《中国企业品牌成长力报告（2026）》 小米腾讯海尔智家领跑品牌成长力榜",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16V1hIMXliUVZvSzUwTXVyVnhkYUhuUDBXaUhWMXhOWW9vT2RhYjlpUXpCQnkyWVdtNVN6eWJVNkNKTWRJUmtVSHQyenZGLU1BQk91dXBzbXFBSVNFLVhLVVQtQjRHQjA2c01OaVM2WVVvc2dsbzh3WA?oc=5",
-      "source": "新浪财经",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-29T17:17:00.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 17:17:00 GMT",
-      "category": "产品",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 3.069
-    },
-    {
-      "title": "腾讯再战Personal Agent， 小元能借到鹅厂生态的力吗？",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHFwWjE0empxdUVFQzJocmNSM2JVb3kyVXNjT29Da19sWWpVTUNJZkZEVndiUmRJaXI1RWlDWDVta0JDSkpMQ3VURDFXMXVxM1V1Y1Qwa2pjYjNnU3hCanF1WHJhdzZNMzhucjZsQXpsQXcwY0YtVzJnSmJpdEpqLTZsQ251a1JDZGczMFZaVUNZOE1oOGVUcUlOSF8?oc=5",
-      "source": "富途牛牛",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-29T12:13:00.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 12:13:00 GMT",
+      "title": "贵州茅台：融资净偿还913.57万元，融资余额142.08亿元",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SUWR1LWd1dEVTNGQyTXRHSUJ5T0JXelplWUs0YzA3Q1h5QU45N2tIbnNUcERfNkFINzdyeDhJU2RKRjRpeUQ1ZzAxVHVFSTd2OG83VUxzeHRGY3VhSzJiZHlKbzF1QQ?oc=5",
+      "source": "东方财富",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-29T23:54:14.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 23:54:14 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 2.792
-    },
-    {
-      "title": "LABUBU退潮 王宁把“运气”还给时间丨消费变局2026",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1czby1pOV9VdGIzUURXVTZ5MUMzOC1jd0Nyc295RzcyVzF4MHNnaU1RS0FsR1NWV1dNaXVwNm9FMndLYlpnRnZiOGFPYTktUkN4dUVsb2lNMmNKZXVUcG55U0Z2VWg5cmk5RkZlSl9ySXU0ZHkxTnBmQlNhSWxLakowNW9mLXA4eG15bg?oc=5",
-      "source": "21财经",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-12-29T11:58:00.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 11:58:00 GMT",
-      "category": "行业",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 2.78
+      "heat": 3.161
     },
     {
       "title": "腾讯：近百家金融机构接入WorkBuddy，单应用最高调用超6200万次",
@@ -951,7 +921,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 2.678
+      "heat": 2.462
+    },
+    {
+      "title": "LABUBU退潮 王宁把“运气”还给时间丨消费变局2026",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EMGVkRk9yV0tjUlJIMURWQVZOdmVIX0tlZGhxWHZXamxJaXBzazh0aWVzbDJmcGMydEpOMWhaakJtQW4xU2loM0dPLTlhc2xiVTU1ZVhYQ290eURqOTFub3h0b3ZjQQ?oc=5",
+      "source": "东方财富",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-29T09:48:28.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 09:48:28 GMT",
+      "category": "行业",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 2.462
     },
     {
       "title": "茅台酱香酒的“成年礼”",
@@ -966,7 +951,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 2.578
+      "heat": 2.378
     },
     {
       "title": "理想汽车拟向李想授予1.03亿股购股权，但得做到1万亿港元市值才能拿满",
@@ -981,7 +966,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 2.419
+      "heat": 2.242
     },
     {
       "title": "中国企业品牌成长力报告发布：小米、腾讯、海尔智家位居前三",
@@ -996,39 +981,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 2.391
+      "heat": 2.218
     },
     {
-      "title": "理想汽车拟调整股权激励计划：向李想授予1.03亿股购股权，最高市值考核目标达1万亿港元",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nXzhFNmVMR1p3TndEWUpGQVA4X1RYekVTZnB6MGJ4YTEyNUV5QUg1T0RKT1NtWWlyS1pkcXBVOGVZSXQ3ZjdPSzRHaFJiTU02TDdIMU1EME94bGlmdkpVVGp4bVBndw?oc=5",
-      "source": "每日经济新闻",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T01:35:00.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 01:35:00 GMT",
-      "category": "股价",
-      "alert": "pos",
-      "alertWords": [
-        "股权激励"
-      ],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 2.348
-    },
-    {
-      "title": "理想、九号，在常州又有新动作",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IUWFZUzEyRlc5V3NjYW5pZnZubGxYaVFMMnZ6aXFOaU90SEEtZUVSSjhZM1A2LVBzYllzaGJZa2k1YTJSaVRtYjJ0MmFpQk9zMnA2UXdSNktDTVBGMEYtcjhVY2hzQXNBaGlIOHpVRjJlb3RHRVE?oc=5",
-      "source": "新浪财经",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T01:31:46.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 01:31:46 GMT",
+      "title": "中际旭创目标价涨幅超35%；贵州茅台、漳州发展等股获推荐｜券商评级观察",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV1NnR1FDQ3R2YTM0MEFYNGdMOUFadWh5MFdsY0VxaDN0amhGbWpZVTN5R2xoSkdDR2oxNTg1QUR1ekdPcE9WRVFhcVZVTXA1Tm45bENWdkpwbVVnQXFkdHluUGtlaFR1ZUY1eGlsdTdjZ0ljR09PQUdVRXgzMkRyZUtvd01jaUJxRDkwZQ?oc=5",
+      "source": "21财经",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-29T01:02:00.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 01:02:00 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 2.346
+      "heat": 2.164
     },
     {
       "title": "电商适老化下一程：拼多多把客服热线改成“老人友好”",
@@ -1043,7 +1011,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 2.328
+      "heat": 2.163
     },
     {
       "title": "京东超市秒送：五粮液专卖店入驻数突破1000家",
@@ -1058,7 +1026,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 2.32
+      "heat": 2.157
     },
     {
       "title": "拼多多：Zhao Jiazhen拟出售6万份ADS，市值约540.78万美元",
@@ -1073,7 +1041,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.999
+      "heat": 1.877
     },
     {
       "title": "泡泡玛特(09992.HK)12月28日回购28.00万股，耗资3882.26万港元",
@@ -1090,7 +1058,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.895
+      "heat": 1.785
     },
     {
       "title": "泡泡玛特12月28日斥资3880万港元回购股份",
@@ -1107,7 +1075,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.893
+      "heat": 1.783
     },
     {
       "title": "茅台酱香酒渠道库存率先实现出清 2027年打造60亿级王子酒、培育10亿级华茅酒",
@@ -1122,7 +1090,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.849
+      "heat": 1.744
     },
     {
       "title": "拼多多订单里的返乡青春",
@@ -1137,7 +1105,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.83
+      "heat": 1.727
     },
     {
       "title": "“三心”齐力：茅台酱香酒赋能渠道、厂商同心向C",
@@ -1152,22 +1120,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.824
+      "heat": 1.721
     },
     {
-      "title": "茅台定调2027：市场化改革将走向纵深，重塑消费者关系、渠道转向品牌运营商",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xZ2k2ZmNHSl9wSmpkaWN2Z3E4eXZ4NmMybDRHZUwycjlNNGZiYjVDR3lyVzgyVUQ3MUJIbEhFbXI1bUhqQTA2UWg2dFR0YkdXQmpKY1IwYWt0RXQ1ZDRrdA?oc=5",
-      "source": "东方财富",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-28T04:55:45.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 04:55:45 GMT",
-      "category": "行业",
+      "title": "“蔚小理”芯片战升级：小鹏落子L4重载，理想瞄准机器人，蔚来已探路外部收入",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VbVdZbmRDa0VtbUtnRUdld1RPTHM3Q2xpM0MzdUxEVUFqNDNFbUlHelQxSElLZmlUeDI0OVJfSEVEWWRoWXBORDQxbkplbllyMGV5TjZoMVg0UkQ2NTZhbkRiWTNxUQ?oc=5",
+      "source": "每日经济新闻",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-28T05:50:00.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 05:50:00 GMT",
+      "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.794
+      "heat": 1.711
     },
     {
       "title": "拼多多创始人黄峥拟减持股份，对应市值约5.81亿",
@@ -1184,7 +1152,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.772
+      "heat": 1.675
     },
     {
       "title": "不竭泽而渔、不唯指标：茅台酱香酒“三端发力”同心向C",
@@ -1199,7 +1167,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.752
+      "heat": 1.657
     },
     {
       "title": "午间收盘，贵州茅台股价重返1500元上方！",
@@ -1214,7 +1182,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.75
+      "heat": 1.655
     },
     {
       "title": "泸州老窖(000568.SZ)：12月25日获融资买入0.80亿元 融资融券余额20.04亿元",
@@ -1229,7 +1197,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.738
+      "heat": 1.645
     },
     {
       "title": "理想汽车-W(02015.HK)9月11日回购67.96万股，耗资3127.40万港元",
@@ -1246,7 +1214,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.647
+      "heat": 1.563
     },
     {
       "title": "风过群山 | 泡泡玛特下山记",
@@ -1261,7 +1229,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.628
+      "heat": 1.546
     },
     {
       "title": "加速改革深化转型 茅台全面向“C”",
@@ -1276,7 +1244,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.601
+      "heat": 1.521
     },
     {
       "title": "贵州茅台健全厂商合作机制",
@@ -1291,7 +1259,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.597
+      "heat": 1.518
     },
     {
       "title": "贵州茅台：酱香酒明年投放量将与今年持平 对经销商实行分档准入制",
@@ -1306,7 +1274,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.544
+      "heat": 1.47
+    },
+    {
+      "title": "茅台定调2027：市场化改革将走向纵深，重塑消费者关系、渠道转向品牌运营商",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kYklfSVlSSWlKTVlUU2IzMXVkZDVfSmhFYW1CY1MtcXBKTGp4b2lld0s5dkdNcHcwNmV6c1hiQmF5TldYYWJKTHYwQTNJVFhqTTl6Z2U5MzhVeEhqWDhjYk9ld2NlQQ?oc=5",
+      "source": "东方财富",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-27T14:24:03.000Z",
+      "pubRaw": "Sun, 27 Dec 2026 14:24:03 GMT",
+      "category": "行业",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 1.465
     },
     {
       "title": "俞敏洪跨界组酒局：东方甄选联名宝丰、泸州老窖、珍酒，自营白酒开卖数小时售超2300件",
@@ -1321,22 +1304,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.523
+      "heat": 1.451
     },
     {
       "title": "佣金封顶8%、一年一评：茅台代售制2027年开跑“赛马”",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yX2laVVhZM3ppWG1rTDNQRy00TG9iV1pFZUt4b3ZmMVcxOFJYNHFla3liOVRNWS1jS3pYRkJYRzVXTk85YVYxbkZHdjJTVVRIaGRVR09acUlkOU1PcVFkMW5CMklhUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxMTVhY1I0OE84RXdXSllBaW50Nzc1Q1lmUzk0VVN3QWJVLWh1NS1mSi1taDRKSjVzamJrM201bllzVFJaSjVSa2tFZ2MtTnQ4ME1QdUR0QTU0aG5RX1RFVQ?oc=5",
       "source": "东方财富",
       "company": "贵州茅台",
       "code": "600519.SH",
-      "pubDate": "2026-12-27T09:14:23.000Z",
-      "pubRaw": "Sun, 27 Dec 2026 09:14:23 GMT",
+      "pubDate": "2026-12-27T09:24:56.000Z",
+      "pubRaw": "Sun, 27 Dec 2026 09:24:56 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.465
+      "heat": 1.4
     },
     {
       "title": "从“大刀阔斧”到“修炼内功”，茅台酒全面向C进入第二阶段",
@@ -1351,7 +1334,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.458
+      "heat": 1.392
     },
     {
       "title": "从“卖酒”到“卖生活方式”！2027贵州茅台酒全国渠道商会 释放哪些关键信号？",
@@ -1366,22 +1349,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.455
-    },
-    {
-      "title": "基础计提5%、激励包最高8%，茅台细化2027年渠道激励规则",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlZWFWQTZ4MHg2RDZYM2hJS0RyRzQtc1AtU3M3ZWpsU3dTZEdNQjktb0FWSUlOU1czWTlfeU81Qkl0SGNFU01rcncyRWNIdnJuQVQ0VHlpdlVBdFlYXy1DcjBoOEpoQQ?oc=5",
-      "source": "每日经济新闻",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-27T08:23:00.000Z",
-      "pubRaw": "Sun, 27 Dec 2026 08:23:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 1.453
+      "heat": 1.389
     },
     {
       "title": "重磅信号！茅台集团，2027年大转型",
@@ -1396,7 +1364,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.436
+      "heat": 1.371
     },
     {
       "title": "海量财经丨茅台实行“佣金制”激励和“赛马式”竞争 经销商：卖好卖差都一样成为过去式",
@@ -1411,7 +1379,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.408
+      "heat": 1.346
     },
     {
       "title": "港股爆发！腾讯、网易、阿里、美团、京东、百度，集体大涨",
@@ -1426,7 +1394,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.376
+      "heat": 1.317
     },
     {
       "title": "茅台集团明年主线定了！董事长陈华最新发声",
@@ -1441,7 +1409,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.376
+      "heat": 1.316
     },
     {
       "title": "茅台明确2027年代售制“赛马”规则 渠道商佣金最高8%！段永平评论",
@@ -1456,7 +1424,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.372
+      "heat": 1.313
     },
     {
       "title": "茅台酱香酒按季度动态调整合同签约量，根据动销可增可减",
@@ -1473,7 +1441,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.371
+      "heat": 1.312
     },
     {
       "title": "茅台酱香酒定调2027年市场工作：合同量按季度动态调整",
@@ -1488,7 +1456,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.361
+      "heat": 1.303
     },
     {
       "title": "云端AI芯片龙头燧原科技：未来对腾讯销售金额提升将持续",
@@ -1505,7 +1473,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.33
+      "heat": 1.275
     },
     {
       "title": "茅台集团王莉：把消费者服务升级为“有温度、可感知”作为主要目标",
@@ -1520,7 +1488,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.302
+      "heat": 1.249
     },
     {
       "title": "2027茅台酒市场政策解读：把精细化运营贯穿市场化改革的全过程",
@@ -1535,7 +1503,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.28
+      "heat": 1.229
     },
     {
       "title": "茅台代售佣金规则明确：基底佣金5% 激励包最高8%",
@@ -1550,7 +1518,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.274
+      "heat": 1.223
     },
     {
       "title": "今年成交订单超1339万，2027年i茅台将建立退换货标准程序",
@@ -1565,7 +1533,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.27
+      "heat": 1.219
     },
     {
       "title": "茅台召开茅台酒全国渠道商会，定调2027年全面向C路径",
@@ -1580,7 +1548,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.229
+      "heat": 1.182
     },
     {
       "title": "拼多多雄安公司新办公楼正式投入使用，首批500名员工即将入驻",
@@ -1595,7 +1563,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.174
+      "heat": 1.131
+    },
+    {
+      "title": "同是705km续航，岚图泰山比理想i9贵6万，区别有多大",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sYUJNUUdnd1hTdnNoVzE0UWhCbUNXYVJ1X1Q4bDR4NW8teFdTLVpBRXN3YnJSYXVDVUlfcUJoVDR4S3hMZE1hOXJJZlFRRnJ0eFJYYVR4NUMtTFU?oc=5",
+      "source": "汽车之家",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-30T01:22:06.000Z",
+      "pubRaw": "Wed, 30 Dec 2026 01:22:06 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 1.086
     },
     {
       "title": "华西证券：泸州老窖集团有限责任公司持股比例拟降至13.23%",
@@ -1610,52 +1593,82 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 1.117
+      "heat": 1.077
     },
     {
-      "title": "出海账本｜理想汽车向李想授出1.03亿股购股权，万亿港元市值目标怎么算？",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQmJsWG0tYXJlQWZydHRQWXlmWW1qMTZ0OHAweTlLenJ3TU5QLUo4QzJObEJPdmp1QjVlRjhYbm1ZZUVRcFVsSUJueEpDRXNrM2pSQlBZLUcxR0k?oc=5",
-      "source": "网通社汽车",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T15:43:11.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 15:43:11 GMT",
-      "category": "股价",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.993
-    },
-    {
-      "title": "【视频】22年理想L9max，车况原漆，6万多公里",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVXdjUkprcTZLNnBjaFBmN2o0WURQS3R4ZlBCQUlSVG5fUUNqVkJ3RDdBQUtUOEtfZGZVRGllNmhrVmFtS2dyeDlZYVVYbVdyZHkySWFLcHVTek0?oc=5",
-      "source": "汽车之家",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T15:37:26.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 15:37:26 GMT",
+      "title": "连县里最偏的村，拼多多都有办法送进来 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EdUVSck5iZDBIYVhac3FDalE4MktFU1dYZlpwTmRnSTgycTJ3NnFOSGZzWVNUcmtXTkY0RmNzajJHaDZ2eHRUb2xrR1BlSGlPamwzbkdqcTlsYXBrN3prZQ?oc=5",
+      "source": "Google",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-30T00:57:14.000Z",
+      "pubRaw": "Wed, 30 Dec 2026 00:57:14 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.991
+      "heat": 1.076
     },
     {
-      "title": "车主称50多万买的理想L9，刚提车4天加速失灵，踩油门没反应，只能跑30公里/时，门店称后电驱控制器损坏不在三包拒退车，目前双方协商一致",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZEZVX0l5UnI1R05hX2gtMUtHZHRuemJ3ZXlZMU5HcXctMXdqSDR0MlZ1TW5wVEJqMnNiclVwNm9aa2Y0RHloNlNhWVlsa2xCRVNDRUhTd09YdTRaYnROVDU1eXdhc0ZIbkhTT1VfZW1QTTVwTmRNcFdGWEVpZk1FSGhlNXJkT3lSZlJJUg?oc=5",
-      "source": "搜狐网",
+      "title": "省3.69万带激光雷达，岚图知音与理想i6谁更懂你的智驾需求",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBORzVmX0VSRjZLUTdkYl9BcEJmUVJuWVpRMktacFYtSTlXbmo0V3dzZkI2X2FYV3VNZlI4WnJnVnRtX0ZlZE5XOUpGWkI5VnBERmtJa1RnclI1RWs?oc=5",
+      "source": "汽车之家",
       "company": "理想汽车",
       "code": "02015.HK",
-      "pubDate": "2026-12-29T14:34:20.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 14:34:20 GMT",
+      "pubDate": "2026-12-30T00:37:54.000Z",
+      "pubRaw": "Wed, 30 Dec 2026 00:37:54 GMT",
+      "category": "关键变量",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 1.069
+    },
+    {
+      "title": "大型纪录片《拼多多意义》",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aOGFZdGlYbXlYb0lyYVZlVEJrS1N6ek9VTWtPSk1XZzZEX3hrR18taGNhS2FmWkxqcXI3bWFHOXRNMThTalAtYkNCeDIyQQ?oc=5",
+      "source": "虎扑体育网",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-29T21:06:51.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 21:06:51 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.998
+    },
+    {
+      "title": "连续九年“绑定”博鳌，五粮液“国际化”棋局走到哪一步了？ - static.nfnews.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdjRkaDB1OFJmLW56NGJQcUFEX0RjTkxBaGhLcHp3ZWhRdVI1UUZPZW1hLV9wbGJTSF9vMUstNGZQT3ZLY0RGa3NOSFVLckFpX1B3QTdTRjNNdkk4cGNhdHB1VVNyemlYUU12VVhpSkVZWnhiWVIyV2U1bERRTklPTU5KNA?oc=5",
+      "source": "Google",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-29T18:14:00.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 18:14:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.946
+    },
+    {
+      "title": "新京报品牌研究院发布《中国企业品牌成长力报告（2026）》 小米腾讯海尔智家领跑品牌成长力榜",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenk4SGpjckFPWXE0Yy0yQUctTl9Lc2dkcjctWkNEUGxEc0dfTktNdVRjUHRidFVHZlBVdHlpODEwOS1JU3ZRWTNhbmMtbFRTRHc3Qm1MRENrczRXMllPUi15Wk41U0FGRTBHc0VUR3hoaHVVM2kwMkxEVlMyeldFaThmYWUyN2MwQWtvcA?oc=5",
+      "source": "搜狐网",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-12-29T17:25:07.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 17:25:07 GMT",
       "category": "产品",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.971
+      "heat": 0.932
     },
     {
       "title": "不设上限！云端AI芯片龙头燧原科技：伴随算力需求扩张，2027年对腾讯系主体A关联交易额预计超21.65亿元",
@@ -1672,22 +1685,37 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.955
+      "heat": 0.926
     },
     {
-      "title": "理想i6保值率85.9%居纯电第一 续航780km",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92Tkt6SzJrdkM2UE9XQ0ZBYzVVU2pFNVFUQlZtVG5Lcl9QN3UtNGxHSDVkVVZCem1Xd1dSSDRQNkpma1g5SzlqaUJHUGkzNlRwY2ZEWXJQcjVKaU0?oc=5",
-      "source": "汽车之家",
+      "title": "出海账本｜理想汽车向李想授出1.03亿股购股权，万亿港元市值目标怎么算？",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQmJsWG0tYXJlQWZydHRQWXlmWW1qMTZ0OHAweTlLenJ3TU5QLUo4QzJObEJPdmp1QjVlRjhYbm1ZZUVRcFVsSUJueEpDRXNrM2pSQlBZLUcxR0k?oc=5",
+      "source": "网通社汽车",
       "company": "理想汽车",
       "code": "02015.HK",
-      "pubDate": "2026-12-29T12:29:34.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 12:29:34 GMT",
-      "category": "关键变量",
+      "pubDate": "2026-12-29T15:43:11.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 15:43:11 GMT",
+      "category": "股价",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.935
+      "heat": 0.905
+    },
+    {
+      "title": "车主称50多万买的理想L9，刚提车4天加速失灵，踩油门没反应，只能跑30公里/时，门店称后电驱控制器损坏不在三包拒退车，目前双方协商一致",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZEZVX0l5UnI1R05hX2gtMUtHZHRuemJ3ZXlZMU5HcXctMXdqSDR0MlZ1TW5wVEJqMnNiclVwNm9aa2Y0RHloNlNhWVlsa2xCRVNDRUhTd09YdTRaYnROVDU1eXdhc0ZIbkhTT1VfZW1QTTVwTmRNcFdGWEVpZk1FSGhlNXJkT3lSZlJJUg?oc=5",
+      "source": "搜狐网",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-29T14:34:20.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 14:34:20 GMT",
+      "category": "产品",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.887
     },
     {
       "title": "理想i6一年保值率85.9%，拿下纯电车型第一",
@@ -1702,7 +1730,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.935
+      "heat": 0.857
+    },
+    {
+      "title": "星星人上春晚，泡泡玛特想要的不只是下一个LABUBU",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oZERkdnlYS25VVUVORnBzZ2ZZcVZpOWRUWTJTWFVnOU93bU50RndkZnJ2V0dLYkxzem9vQ2ZLM3B0NmR2VlFoTGlwOXpFbVJEQlE?oc=5",
+      "source": "CBNData-第一财经商业数据中心",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-24T09:25:46.000Z",
+      "pubRaw": "Thu, 24 Dec 2026 09:25:46 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.853
     },
     {
       "title": "南向资金追踪｜净卖出超24亿港元 减持药明生物和腾讯加仓多只内银股",
@@ -1719,7 +1762,7 @@
       ],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.93
+      "heat": 0.852
     },
     {
       "title": "理想连续三个月拿下新能源保值率第一",
@@ -1734,7 +1777,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.926
+      "heat": 0.849
+    },
+    {
+      "title": "理想汽车正式登陆科威特和黎巴嫩",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IVlRPa0hxbnVMalRBQ2NnbDhBdzVvY2tvS3R4WkdEQlU4X2taV1dEVXVXTGFGWFpNeE80QnR2dXBKUUtvb1RwUTdGcDc2QW1pR1NUaHJDeWphWVctOHZOUDhjSzJ6dw?oc=5",
+      "source": "东方财富",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-24T08:27:11.000Z",
+      "pubRaw": "Thu, 24 Dec 2026 08:27:11 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.848
     },
     {
       "title": "24.98万 理想i6第24万辆下线 标配马赫M100",
@@ -1749,22 +1807,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.923
-    },
-    {
-      "title": "出海账本｜新石器拉来理想智驾前高管，无人物流车海外十万辆目标怎么算？",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QT0xZWDNxajNkSm1NRlZmam96LTc5bUhSb2FWRkVWZmp4M2ZyODdETHhpMFJMeXBJSW5qRDR3UFBkdktscmtYYWVVR2o0U0k3M0ZqdDhKbWRUY2s?oc=5",
-      "source": "网通社汽车",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T11:39:10.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 11:39:10 GMT",
-      "category": "行业",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.922
+      "heat": 0.847
     },
     {
       "title": "新能源车开一年还值多少！理想连续三个月保值率第一：i6拿下纯电榜首",
@@ -1779,7 +1822,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.92
+      "heat": 0.844
     },
     {
       "title": "理想 i6 第 24 万辆正式下线",
@@ -1794,7 +1837,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.911
+      "heat": 0.836
     },
     {
       "title": "行业观察｜渠道之问：面向2027，贵州茅台如何“蹄疾步稳”？",
@@ -1809,7 +1852,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.91
+      "heat": 0.835
     },
     {
       "title": "单瓶76.5元！五粮液股份出品 瑞阳祥云52度白酒双瓶大促",
@@ -1824,7 +1867,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.91
+      "heat": 0.835
     },
     {
       "title": "【网通社快报】理想i6第24万辆正式下线",
@@ -1839,22 +1882,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.906
-    },
-    {
-      "title": "第24万辆理想i6正式下线，现款官方指导价24.98万元起",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmVDTW01Yk9vOVNzbnhVN283eWtMTHNiTlAwcWhtaGgza0NDMEloYzdVSlJhV0pBN0x6ZXI5VkdTZ05mVlF3aVBtbzZDWll1eFVOekp2dndLZXp3YWs1Um5jM19oVXliNGFDY2NEV0I3RFFObGM2eFBrM2hDMkNrWGZFRW54bDNk?oc=5",
-      "source": "搜狐网",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T10:32:33.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 10:32:33 GMT",
-      "category": "关键变量",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.904
+      "heat": 0.832
     },
     {
       "title": "Nike或与泡泡玛特合作推出2027年女足世界杯联名系列，瞄准中国年轻女性市场",
@@ -1869,7 +1897,54 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.902
+      "heat": 0.829
+    },
+    {
+      "title": "传Nike将与泡泡玛特合作",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOckJjNnZscFQ5TndmSHdTakZTcTAwM1lPbXpobXc3Rm8wRHdLZVZ6c3hfdTRGb3h0cFJYR0prQm84VnBBeVFJWmNXQ1NRcV9jTm5aTkxzREtzZGIxd0tlU1pwY3Frd3I4TF9hVXMzeXVrOFRTQVhjS0VZWjduREQ0N2l5RVdkUThxaUNWcg?oc=5",
+      "source": "搜狐网",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-29T10:25:06.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 10:25:06 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.829
+    },
+    {
+      "title": "一位22岁草原兽医的拼多多账单",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemFWVGc3QjBWcG5jWWF1SzRKR3BfLURmVGlqSTU0M3FLZGZSaDRBYndZbnFRWDhRRlhBeldfNHA2VTdCZG5tUVpxMl9kak5uWmJSY1F1azB6WUFoVjV0ZENwN0R5MkNrZ2lDc1BwQnhPR05HdWNWZHRmclZYRzR4YUcySG9ZaV92?oc=5",
+      "source": "搜狐网",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-29T10:22:58.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 10:22:58 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.828
+    },
+    {
+      "title": "泡泡玛特斥资3959.31万港元回购28.00万股",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMWdRbkQtS0NyUkllelVPNDBpZlVSemlqN0l5WmFUQUVvb2tiSXlYenRZLXJFUE0yY1ltUC1qdjh5eW13UlAyT3Q2VFlSY3A3TVlBTWlWNll4UWxuc05raFJOd1lWQ2hqQm5QdDJRbUt6ejNNelVXd1otaHgwaS1XNXJjOFZZVkFV?oc=5",
+      "source": "搜狐网",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-29T10:07:11.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 10:07:11 GMT",
+      "category": "公告",
+      "alert": "pos",
+      "alertWords": [
+        "回购"
+      ],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.825
     },
     {
       "title": "【视频】进退裕如-理想L9 Livis深圳秋名山深度试驾！",
@@ -1884,7 +1959,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.897
+      "heat": 0.825
     },
     {
       "title": "泡泡玛特(09992.HK)12月29日斥资约3959.31万港元回购28万股",
@@ -1901,7 +1976,22 @@
       ],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.896
+      "heat": 0.823
+    },
+    {
+      "title": "营收进入白酒前四，重新认识茅台酱香酒",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByTklCeWh1dVRWN0cxMmcxNnBmSG5FbFNTeEpxdm83cVdDWjB6NlhCQ2FGVHh4emFuQmxsdFNXeUthTkJieFpIM0I5Q1NpUEx5WTg3anJ3?oc=5",
+      "source": "QQ News",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-29T09:55:46.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 09:55:46 GMT",
+      "category": "业绩",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.822
     },
     {
       "title": "【视频】给闺蜜生日准备惊喜，和第二代海鸥一起去泡泡玛特开盲盒",
@@ -1916,7 +2006,37 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.888
+      "heat": 0.817
+    },
+    {
+      "title": "理想拟改用市值考核李想期权，首档对应每股约102.42港元",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5sNU1vQ0pnMHB4dzZaZnMtZl9jc1lpUThPZXRNa2QxbUN1d0tfTTZKeFk0dVFKaWVWaEtOemdVZm9OUQ?oc=5",
+      "source": "汽车商业评论",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-29T09:27:00.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 09:27:00 GMT",
+      "category": "股价",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.816
+    },
+    {
+      "title": "强强联合，泸州老窖携手东方甄选做实“向C”",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0tFek04MmRwbmJrWjFsZFVlLW9SazRjejBiVEZXejB6ZV9fMW1xMnBPOURFYnpLSXprMEpiUTNMdWhWbkpzNENzWXN5RndXYmZGOHhmRmNES01ieHNsc2JycWE0Tm9qZGw2SWJjaVlfcmQtNDZ1R0FhZkZfZ3RKVFI5clhDU21W?oc=5",
+      "source": "搜狐网",
+      "company": "泸州老窖",
+      "code": "000568.SZ",
+      "pubDate": "2026-12-29T09:00:10.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 09:00:10 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.811
     },
     {
       "title": "白酒发力“开门红”动销，消费ETF汇添富(159928)指数收红！泡泡玛特涨近2%昨日再度回购 - Jiemian.com",
@@ -1933,37 +2053,7 @@
       ],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.878
-    },
-    {
-      "title": "星星人上春晚，泡泡玛特想要的不只是下一个LABUBU",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oZERkdnlYS25VVUVORnBzZ2ZZcVZpOWRUWTJTWFVnOU93bU50RndkZnJ2V0dLYkxzem9vQ2ZLM3B0NmR2VlFoTGlwOXpFbVJEQlE?oc=5",
-      "source": "CBNData-第一财经商业数据中心",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-12-24T09:25:46.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 09:25:46 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.877
-    },
-    {
-      "title": "理想汽车正式登陆科威特和黎巴嫩",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IVlRPa0hxbnVMalRBQ2NnbDhBdzVvY2tvS3R4WkdEQlU4X2taV1dEVXVXTGFGWFpNeE80QnR2dXBKUUtvb1RwUTdGcDc2QW1pR1NUaHJDeWphWVctOHZOUDhjSzJ6dw?oc=5",
-      "source": "东方财富",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-24T08:27:11.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 08:27:11 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.872
+      "heat": 0.808
     },
     {
       "title": "京东超市秒送：入驻的五粮液专卖店已突破1000家",
@@ -1978,7 +2068,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.869
+      "heat": 0.801
     },
     {
       "title": "腾讯控股(00700)出现大手买入2.11万股，成交价$349.0，涉资736.39万 - AASTOCKS.com",
@@ -1993,7 +2083,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.869
+      "heat": 0.801
     },
     {
       "title": "茅台代售“赛马”落槌：最高佣金8%背后，加速摆脱飞天依赖 - ThePaper.cn",
@@ -2008,7 +2098,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.868
+      "heat": 0.8
     },
     {
       "title": "泡泡玛特(09992)_泡泡玛特怎么样 - 热门讨论",
@@ -2023,22 +2113,67 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.867
+      "heat": 0.799
     },
     {
-      "title": "拼多多步兵派件赚$4 遭票控而离职 批外判拒代缴、包裹丢街过夜",
-      "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNd1h5VkxQVFpGVExILU91TU1IdVBDdEtKQXZ2bFVpaGR1c09wdTZQUGNMSFR0RzZkWldjdjNTcWZwVUQwNno3QzBmTV9tLWRUaEUwamN6MGU4TmhBdXBhaHc1dWFvWm5ERGJhV2ZVYzZPOGZqYXZGbERvdXlkVnp0Zkgwby1kcnJYdEtJV3pveU4wcC1pMVJxSndjcmg3Z3R0WnFsQ0Y4UmM3NXFVX1hQYlhfcFV0YVFERUl2b2RXMC1iRmhIa18ycnNSS0FMVWNTY2Z4b2JpTmlCSWFVSU1kb1pfX3pvQUNrSERsalJoeGlTWjFjRm9tcUlBTWhSdE1xeWM0d09HOFVSSk1BTkdxN05wNEZ4YWtYZzVvMXRwNndEa25ibHFuSFRfUmhWcW5WYzlMc21tMTlScWZYcVE4R0thV1NKRVhoWXVlYVZCVXpWT181UTRZTEdjVHowRldxUG5NemNXSTdJT3JHdVJiQkhXVk1GQUpVRHBqYkFHYTNOZE1TbjR2ekx5Z1BPVVZDeEE3SWR0cTU3R1k5LU02cUZhTG8xNlIxN0ZzT3B4ejg5UE1zMDhkaQ?oc=5",
-      "source": "香港01",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-29T08:02:00.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 08:02:00 GMT",
+      "title": "理想汽车，又杀回来了",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqeDlaZGJhT29INDJrREd5UmRCdF9jemlQTThBa3lNTGQ5eXNmc0NndnI1YmZxeWFkY1hpZVhrODNHQTg1ZnQwZFk1YWM1c3dhRkxrX09WeWphNzQ?oc=5",
+      "source": "汽车之家",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-29T08:03:29.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 08:03:29 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.866
+      "heat": 0.799
+    },
+    {
+      "title": "腾讯控股午前涨逾5% 11月腾讯WorkBuddy多端访问量1.94亿次",
+      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNd012UG93U1plQmgxdzlfR2hnMS1WYUZOSjdHdzhZYUhzUUFhVHNObmFNN0lYcjRPTGNvcDNaWXI3NE1Xc00tUzhsMGpaaUpRNnBscEllWUdiZzNvT3owbFg4RDhtSk53dTJ6NlNEcVlwdUlST21fdUw3QmZCOWhBbVp1bnlvaXBkVGlWdWd0TGZlSzRlZFJoTVNDMlBhNmxmNHBpRUJ0QU9uSWUzTnI1a2htaGx5M0hNay1URkwzYlZpV2xKWUxkbUlSZkNHMUhSd0h5UjRPZE9zQWpaY1d1cE40U2NBSTB0NTJ1YU84eWRSVnhiYkg4WlZsbUtZNzB0MnZJVzhaeHByeWhndmVWUmdRZnY3dUVJZ3QtdFBmWE9CNUNkT2xtZjI4V3BNY2d3Zzh3bWJDVXN4OXhQODBRbkp3aS02LXZHQm5ZLVg4V0MwR0JuTm9IcDBBYXQ3b01kMlJKSjVqX0VFeTlOcFE?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-12-23T20:52:35.000Z",
+      "pubRaw": "Wed, 23 Dec 2026 20:52:35 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.798
+    },
+    {
+      "title": "中央汇金、证金公司退出贵州茅台十大股东名单",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHVveGpzY0NXTkN5Y3d5eWlvSkE3Y0FfdmRyYkJ6WGltclZHRW9uN3NaTkRDT18tNnN3Rk1td1FyLUxMdzAtWVItc2tqcU1ZUzZ5NnlsRlU4NnpLRjVfUVZObDBtLW9KcXhINWE3bGpzdEZKdHR4NVFkdDl5QVFnaC0xbHdXVGhTVWRpRlZFWlJzN1dCMERadDkxcE9VXzlQLXpr?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-23T20:34:45.000Z",
+      "pubRaw": "Wed, 23 Dec 2026 20:34:45 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.797
+    },
+    {
+      "title": "腾讯控股(00700)出现大手买入3.56万股，成交价$349.2，涉资1.243千万 - AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNDhHcFFtd2dsVzA0aHpvNnNWdmVaU3U3S3hibE12Qkl1TmNYUG5aSG5sQzFjd2UwRkRwd3NzRGJjdWRDVERKdnZUX3pzSW5kcTdRclF4QXN5Q3FsOFEzWXhHcjVTbDFHZmFSWnB0dV9aU2dEZGNnZk5tZmRfeG9udFFIaG5Mdw?oc=5",
+      "source": "Google",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-12-29T07:39:00.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 07:39:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.794
     },
     {
       "title": "腾讯控股(00700)出现大手卖出3.28万股，成交价$349.6，涉资1.147千万 - AASTOCKS.com",
@@ -2053,7 +2188,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.856
+      "heat": 0.789
+    },
+    {
+      "title": "理想汽车拟向李想授予约1.03亿股购股权，与市值目标挂钩",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDRFRXBpd0xYUzMxVUVxV0VIU3FGRjUxbkZVXzl4YXVqSXl5RXVxMlp4c1NBLThMNTZkQmF5SWhCN3o0b3V5NnVsM2F2dXd1SFdNeVNtNHpiZnlJbVQxcnIzZ0tfVmhZUUJFdUk5N0lyMjNZSTkwdVd3S1kxb1RqMGR6aTJraUd5RE9qOENyWm9mU1RmRTA5a2RpXzAxMkZYdDZ1NlBOSnRuRDNOMlE?oc=5",
+      "source": "北京日报",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-29T04:00:00.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 04:00:00 GMT",
+      "category": "股价",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 2,
+      "heat": 0.789
     },
     {
       "title": "老人买错不会退？拼多多客服热线升级，60岁以上优先转人工",
@@ -2068,7 +2218,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.853
+      "heat": 0.787
     },
     {
       "title": "【视频】理想汽车开出天价股权激励，向李想授予1.03亿股购股权",
@@ -2085,7 +2235,7 @@
       ],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.852
+      "heat": 0.786
     },
     {
       "title": "15点聊电商：怎么护住60岁以上用户？拼多多决定让老人来电优化转人工- 栏目",
@@ -2100,7 +2250,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.852
+      "heat": 0.786
     },
     {
       "title": "腾讯控股(00700)出现大手买入1.88万股，成交价$350.4，涉资658.752万 - AASTOCKS.com",
@@ -2115,22 +2265,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.851
-    },
-    {
-      "title": "理想汽车拟向李想授予约1.03亿股购股权，与市值目标挂钩",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDRFRXBpd0xYUzMxVUVxV0VIU3FGRjUxbkZVXzl4YXVqSXl5RXVxMlp4c1NBLThMNTZkQmF5SWhCN3o0b3V5NnVsM2F2dXd1SFdNeVNtNHpiZnlJbVQxcnIzZ0tfVmhZUUJFdUk5N0lyMjNZSTkwdVd3S1kxb1RqMGR6aTJraUd5RE9qOENyWm9mU1RmRTA5a2RpXzAxMkZYdDZ1NlBOSnRuRDNOMlE?oc=5",
-      "source": "北京日报",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T04:00:00.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 04:00:00 GMT",
-      "category": "股价",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 2,
-      "heat": 0.851
+      "heat": 0.785
     },
     {
       "title": "【风向】率先翻红！红利质量ETF招商(159209)怒刷3连涨，贵州茅台、美的集团、招商银行力挺 - Jiemian.com",
@@ -2145,7 +2280,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.85
+      "heat": 0.785
     },
     {
       "title": "怎么护住60岁以上用户？拼多多决定让老人来电优化转人工- 零售",
@@ -2160,7 +2295,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.849
+      "heat": 0.784
     },
     {
       "title": "经济不烧脑丨五粮液都要开始做外卖了？",
@@ -2175,7 +2310,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.847
+      "heat": 0.782
     },
     {
       "title": "12月27日，覆盖清香、浓香、酱香三大主流香型的三款东方甄选自营联名白酒正式展开全渠道首发。珍酒李渡集团董事长吴向东，泸州老窖股份有限公司副总经理张宿义，宝丰酒业董事长王若飞亮相东方甄选抖音直播间与俞敏洪展开对谈。三款自营白酒中宝丰款双瓶10",
@@ -2190,7 +2325,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.847
+      "heat": 0.782
     },
     {
       "title": "数据说话：理想汽车向李想授出1.03亿股购股权，市值考核目标从2000亿至1万亿港元分五级解锁",
@@ -2205,7 +2340,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.846
+      "heat": 0.782
     },
     {
       "title": "泡泡玛特x耐克合作，将为中国女足推出联名鞋款和服饰",
@@ -2220,7 +2355,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.843
+      "heat": 0.779
     },
     {
       "title": "李想退回旧期权，理想把万亿市值写进对赌",
@@ -2235,7 +2370,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.841
+      "heat": 0.777
     },
     {
       "title": "期待！FH：耐克将与泡泡玛特合作，推出中国女足联名鞋服",
@@ -2250,7 +2385,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.841
+      "heat": 0.777
     },
     {
       "title": "腾讯控股(00700)出现大手买入1.56万股，成交价$349.8，涉资545.688万 - AASTOCKS.com",
@@ -2265,7 +2400,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.837
+      "heat": 0.774
     },
     {
       "title": "不看销量只看市值，理想给李想换了一套激励考卷",
@@ -2280,7 +2415,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.836
+      "heat": 0.773
     },
     {
       "title": "【视频】理想L8Max，原漆带车衣",
@@ -2295,7 +2430,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.834
+      "heat": 0.771
     },
     {
       "title": "前理想智驾掌舵人郎咸朋加盟新石器无人车",
@@ -2310,37 +2445,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.83
+      "heat": 0.767
     },
     {
-      "title": "【网通社快报】理想汽车拟向李想有条件授出1.03亿股购股权",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4weV9fWTQwVWU2eVVMZzE1S1E1RGtyYVhQQUNLMExDeDlSSkRnQmJhTnNzbHFCTFV5RDNlMGI1ZmtfakZtX1c1RTE1QTY?oc=5",
-      "source": "凤凰网",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T01:39:05.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 01:39:05 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 2,
-      "heat": 0.821
-    },
-    {
-      "title": "腾讯控股午前涨逾5% 11月腾讯WorkBuddy多端访问量1.94亿次",
-      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNd012UG93U1plQmgxdzlfR2hnMS1WYUZOSjdHdzhZYUhzUUFhVHNObmFNN0lYcjRPTGNvcDNaWXI3NE1Xc00tUzhsMGpaaUpRNnBscEllWUdiZzNvT3owbFg4RDhtSk53dTJ6NlNEcVlwdUlST21fdUw3QmZCOWhBbVp1bnlvaXBkVGlWdWd0TGZlSzRlZFJoTVNDMlBhNmxmNHBpRUJ0QU9uSWUzTnI1a2htaGx5M0hNay1URkwzYlZpV2xKWUxkbUlSZkNHMUhSd0h5UjRPZE9zQWpaY1d1cE40U2NBSTB0NTJ1YU84eWRSVnhiYkg4WlZsbUtZNzB0MnZJVzhaeHByeWhndmVWUmdRZnY3dUVJZ3QtdFBmWE9CNUNkT2xtZjI4V3BNY2d3Zzh3bWJDVXN4OXhQODBRbkp3aS02LXZHQm5ZLVg4V0MwR0JuTm9IcDBBYXQ3b01kMlJKSjVqX0VFeTlOcFE?oc=5",
-      "source": "新浪财经_金融信息服务商",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-23T20:52:35.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 20:52:35 GMT",
+      "title": "五粮液旗下基金、德赛西威入股循环产业公司乐橘科技",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qanYtbEFQMDZJX3NkOU53d2F5SFlLZlQ0Q2xZY1dIa3daZVZTUHJKcUtaYmU3ck1KY1BLOUFyemhjNVpnczhLTTVyemw2WjAteDFQaHp5YjJUZlJuUm5nUQ?oc=5",
+      "source": "东方财富",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-23T11:46:48.000Z",
+      "pubRaw": "Wed, 23 Dec 2026 11:46:48 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.82
+      "heat": 0.763
     },
     {
       "title": "陈华判断白酒进入减量竞争，茅台启动赛马机制",
@@ -2355,37 +2475,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.818
-    },
-    {
-      "title": "中央汇金、证金公司退出贵州茅台十大股东名单",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHVveGpzY0NXTkN5Y3d5eWlvSkE3Y0FfdmRyYkJ6WGltclZHRW9uN3NaTkRDT18tNnN3Rk1td1FyLUxMdzAtWVItc2tqcU1ZUzZ5NnlsRlU4NnpLRjVfUVZObDBtLW9KcXhINWE3bGpzdEZKdHR4NVFkdDl5QVFnaC0xbHdXVGhTVWRpRlZFWlJzN1dCMERadDkxcE9VXzlQLXpr?oc=5",
-      "source": "新浪财经_金融信息服务商",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-23T20:34:45.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 20:34:45 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.818
-    },
-    {
-      "title": "碎了一地的五粮液",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2dYei1JbjYyRFhYR1MwaHozODdaRmk1SWE5ZVd5bGlzY3VtbUxtLWlieTRfQ055QXRwUDBWUS15Mko3TkZuWmhkZUh2ZlBBaXlFLVhVYmZEcWdZNm4yUmtnVnFQTjZEb0ZEdFBhZHAzdHF4dm5GalNPOGdMYXJnM1dFUHdIN0VkcmFoRGw2UkZVN1dsenRzMVQ2ZXBqcUVub1NsR3JQaHFpczA3eVRJNnNpbUlfM3RvcWhEZDFadEdiYnc?oc=5",
-      "source": "新浪财经",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-23T19:56:20.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 19:56:20 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.816
+      "heat": 0.758
     },
     {
       "title": "【视频】新一代理想MEGA开起来怎么样？",
@@ -2400,22 +2490,37 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.813
+      "heat": 0.753
     },
     {
-      "title": "二手报价15.88万，理想L8，行驶7.8万公里，0次过户",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16cmtRSnozcGtrbm5XVXFvekZ6aTluQ0RZRnBxSm10SnV5amFrVkVFWnlDTmxLMWdGNFdnX1JQUVVhNGdfb0pPZnhmS0MxVG11dG44bjVzeVlSTUk?oc=5",
+      "title": "二手报价18.88万，理想L9，行驶12.5万公里，0次过户",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvUWlES2NvTXl2blZJQUprclV3ZUExcU91M1FqTTlzbFV1X1hUZTN4SHlNZWRJWmtvaHhQTExLZEhsWVdPMlRxU0J2NjVwOFhjem9aRUZ5bFFKMlU?oc=5",
       "source": "汽车之家",
       "company": "理想汽车",
       "code": "02015.HK",
-      "pubDate": "2026-12-29T03:57:29.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 03:57:29 GMT",
+      "pubDate": "2026-12-29T03:50:41.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 03:50:41 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.812
+      "heat": 0.751
+    },
+    {
+      "title": "五粮液：截至10月31日最新股东户数77.00万户，较上期减少0.37%",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5YkQyek90Z3hQRk9PZ2sxTk5EeHE3dlJJVnFWb29EVk5iZ3AweFlIODk3aUoyaS1WcGpvZFkxd2ljZE01S0dhcTNhTFRCRWtEU0dWTVJVMEpQT3RlWTAyaw?oc=5",
+      "source": "东方财富",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-23T08:19:57.000Z",
+      "pubRaw": "Wed, 23 Dec 2026 08:19:57 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.75
     },
     {
       "title": "11月3日，泸州老窖上涨1.29%，解码当前机构状态 - 9fzt.com",
@@ -2430,22 +2535,24 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.805
+      "heat": 0.746
     },
     {
-      "title": "二手报价18.58万，理想L8，行驶2.7万公里，0次过户",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUm1XMUM3c1I3RWxjek1BNHdUNWhsdGlSTV9SdHpzbERMcWh1YUU4S2ViWGNJYnlrWkxqMExPNW1ueHd2ajh3VmNGbEEtaWQ1akxCVF81WTJJYkE?oc=5",
-      "source": "汽车之家",
+      "title": "理想汽车拟调整股权激励计划：向李想授予1.03亿股购股权，最高市值考核目标达1万亿港元",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GNUp3cHJFUnpfcEY2dTZjRnR0Qll1TUlaQmpEczg0ekZIRHpLamRfaG50dEhIY3d5TFV5ZGtlQ19OaHNsbkFocVBPMGtEcUhmQ1MzVg?oc=5",
+      "source": "搜狐网",
       "company": "理想汽车",
       "code": "02015.HK",
-      "pubDate": "2026-12-29T03:24:07.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 03:24:07 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
+      "pubDate": "2026-12-29T03:24:17.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 03:24:17 GMT",
+      "category": "股价",
+      "alert": "pos",
+      "alertWords": [
+        "股权激励"
+      ],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.805
+      "heat": 0.746
     },
     {
       "title": "多起恶势力犯罪典型披露：刘某某等人在拼多多、抖音、淘宝等平台，针对商品瑕疵要挟商户索赔，累计投诉举报5007次，3人被抓",
@@ -2460,7 +2567,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.804
+      "heat": 0.745
+    },
+    {
+      "title": "华创证券：维持贵州茅台“强推”评级 目标价2030元",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zQ1lpTzhNOHZuRjkwRXhlR2RYNjJ3Q3hvN203TWNsZlE4RTM5dlpVZ2I5Ml9DY0dlX0hKOEF1N2ZCWnhsZlFLMHZBTjhCNVBPdzJhdmdiTHdpV0dUOHJrUEU4Z0NHdw?oc=5",
+      "source": "东方财富",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-23T06:45:51.000Z",
+      "pubRaw": "Wed, 23 Dec 2026 06:45:51 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.745
     },
     {
       "title": "同比下滑14.8%！理想汽车发布6月交付量数据",
@@ -2475,7 +2597,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.803
+      "heat": 0.744
+    },
+    {
+      "title": "12月23日港股午盘：恒指涨2.15% 腾讯控股领涨成分股",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qaWRNTkhwRzV0alM0SHVRYjMtbHU4UXoya2RRZE94Y09Uek5jWDJhN2FwZU1ZSlZzV2ZmanJrT0lPa2RWVDQ3ZXNlRHd2ZFB1bXVDSHNKdlBiVXRmZExTQw?oc=5",
+      "source": "东方财富",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-12-23T06:28:33.000Z",
+      "pubRaw": "Wed, 23 Dec 2026 06:28:33 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.744
     },
     {
       "title": "二手报价11.5万，理想ONE，行驶7.0万公里，1次过户",
@@ -2490,7 +2627,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.801
+      "heat": 0.742
     },
     {
       "title": "腾讯控股(00700)出现大手卖出2.21万股，成交价$351.2，涉资776.152万 - AASTOCKS.com",
@@ -2505,7 +2642,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.8
+      "heat": 0.742
     },
     {
       "title": "腾讯控股(00700)出现大手卖出1.61万股，成交价$351.4，涉资565.754万 - AASTOCKS.com",
@@ -2520,7 +2657,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.8
+      "heat": 0.742
     },
     {
       "title": "重磅，理想给李想开出天价股权激励！但必须要完成五大目标",
@@ -2537,217 +2674,7 @@
       ],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.795
-    },
-    {
-      "title": "腾讯控股(00700)出现大手买入3.44万股，成交价$352.2，涉资1.212千万 - AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBydG9SV0xGd3BtcVBvVkxEQ2p5cDFmdktKalo4bmUtcWxrbGd1dDkxazhud0Eza3N3aGxkTkNKSDJyVFVqMVpyZnNEM2FkUzJ5Q1c3NWhILXN1MDM0dExMOWFlNnF4S1owOFBLWFJrazQ?oc=5",
-      "source": "Google",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-29T02:04:50.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 02:04:50 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.789
-    },
-    {
-      "title": "理想李想拟交回1.09亿股，新激励挂钩1万亿港元市值",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvMVV1NVdkNUFWTUZWSmY0dl9acWJJdi1IQUxFQjVaQms1V3FBLVZSb051YkxrR0tXWG1wRTQ4dzdkSXA0bTdVRk1ka2FZa0RIWjJUMVd5Smk1aWc?oc=5",
-      "source": "汽车之家",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T01:32:41.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 01:32:41 GMT",
-      "category": "股价",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.782
-    },
-    {
-      "title": "五粮液旗下基金、德赛西威入股循环产业公司乐橘科技",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qanYtbEFQMDZJX3NkOU53d2F5SFlLZlQ0Q2xZY1dIa3daZVZTUHJKcUtaYmU3ck1KY1BLOUFyemhjNVpnczhLTTVyemw2WjAteDFQaHp5YjJUZlJuUm5nUQ?oc=5",
-      "source": "东方财富",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-23T11:46:48.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 11:46:48 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.782
-    },
-    {
-      "title": "理想汽车(02015.HK)李想拟无偿交回逾1亿股CEO奖励股份美股US Stocks Quote - 外围新闻内容Golbal News Content - AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMk12MDRZTmhkTGlXWHczTmItcGc2RWlzM0dQTFdMM01JR2Itd1hvb0dQOEtKdTE4UWRvOXBZOGFsdDRYRlB0QURGVW1sTDl3SWlRV1FXbk0wRjlCaHk0NExoZk5XMDRkRUNUWFpoUjlMaC04SHp4REZIemdTMENNVEVlc0VqR1otY0xR?oc=5",
-      "source": "Google",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T01:22:00.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 01:22:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.78
-    },
-    {
-      "title": "五粮液：截至10月31日最新股东户数77.00万户，较上期减少0.37%",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5YkQyek90Z3hQRk9PZ2sxTk5EeHE3dlJJVnFWb29EVk5iZ3AweFlIODk3aUoyaS1WcGpvZFkxd2ljZE01S0dhcTNhTFRCRWtEU0dWTVJVMEpQT3RlWTAyaw?oc=5",
-      "source": "东方财富",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-23T08:19:57.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 08:19:57 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.769
-    },
-    {
-      "title": "理想i6换连山电池，11月销量21854辆占一半",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcERlNWpoVk1ldWE1eUNYMG55dERmZDZGaUhsNUNrdnZQZFdSd25PaVhRTUNRTy1uMDV1a21kZW5uZ3VOSGx3ZmZKUVpBM3MtTUNJQkJORTlncG8?oc=5",
-      "source": "汽车之家",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T00:14:43.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 00:14:43 GMT",
-      "category": "关键变量",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.767
-    },
-    {
-      "title": "理想i6弃用宁德时代电池，11月仍卖出21854辆",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wNlhGckplWkszb09WTVByR3F2T200eWVMSHNJeWtaTERISnlKWnk0cTZJWkpCdDE3XzhRY2Qyc05LRWNWMVlad1liRjJTdDlDcW1LVEtjUDU5ZTA?oc=5",
-      "source": "汽车之家",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T00:12:17.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 00:12:17 GMT",
-      "category": "关键变量",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.767
-    },
-    {
-      "title": "理想汽车拟推2027年股份激励计划，计划授权限额占总股本10%",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nbmpCNC1vZDZaM2JLcUtVazR5UjdBZUZ4S1l4MEMwMGQwRU5Qb2pZQW1ra0NJdVFpR2pKcWNvOWVEZHEwUzhzT0RodmhNNHRqcnFlZVZrR3k?oc=5",
-      "source": "36Kr",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T00:10:51.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 00:10:51 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.767
-    },
-    {
-      "title": "理想汽车拟推2027年股份激励计划，建议向李想授出购股权",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwbVJoSHhyTXFhekh5cElCMXhuRUNkQU9vaU5XazRaN2V5N0ZsV2NZUEp0VmtaendBdkM4WFpyZi1PMGtzRTYyUkQ0NGo?oc=5",
-      "source": "凤凰网科技",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T00:04:57.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 00:04:57 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.766
-    },
-    {
-      "title": "放弃宁德时代，7天还能卖51300辆？理想新车，给友商上了一堂大课",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16VjBFczFzQVRZaDRMaXNqLURMNUd3YURYcjVZa1VQZm9uZjdwY3NiWGZmeWhRVHhfNlVRNWl0bWJ6VEdVQnI1U1hIci05Y1Z1UUUyT2VSeDhxeTA?oc=5",
-      "source": "汽车之家",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-29T00:04:43.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 00:04:43 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.766
-    },
-    {
-      "title": "泡泡玛特的下一只羊 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tVnplaXE3WmlzZXVzVlpXa2JUTGlqS3d0em5ONkk5Q1d4bVFDOXFLTUp6U3NRblZpa29pd25TMU9Rb3hIcDFRS0l4Y2kxalV6MnZlenREZVZBbUM5WXhjRA?oc=5",
-      "source": "Google",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-12-29T00:01:45.000Z",
-      "pubRaw": "Tue, 29 Dec 2026 00:01:45 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.765
-    },
-    {
-      "title": "华创证券：维持贵州茅台“强推”评级 目标价2030元",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zQ1lpTzhNOHZuRjkwRXhlR2RYNjJ3Q3hvN203TWNsZlE4RTM5dlpVZ2I5Ml9DY0dlX0hKOEF1N2ZCWnhsZlFLMHZBTjhCNVBPdzJhdmdiTHdpV0dUOHJrUEU4Z0NHdw?oc=5",
-      "source": "东方财富",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-23T06:45:51.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 06:45:51 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.763
-    },
-    {
-      "title": "12月23日港股午盘：恒指涨2.15% 腾讯控股领涨成分股",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qaWRNTkhwRzV0alM0SHVRYjMtbHU4UXoya2RRZE94Y09Uek5jWDJhN2FwZU1ZSlZzV2ZmanJrT0lPa2RWVDQ3ZXNlRHd2ZFB1bXVDSHNKdlBiVXRmZExTQw?oc=5",
-      "source": "东方财富",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-23T06:28:33.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 06:28:33 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.762
-    },
-    {
-      "title": "理想原智驾一把手郎咸朋加盟新石器！",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ob0t4YjBOOFV4OVNwUFNZWUZMSG44ZTFhaFNveHA0emFnZWJqeU9pVVBZMUIzbm12VjhmdUJBVGtobVl2M3hSaF9JdEM5QQ?oc=5",
-      "source": "车东西",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-28T22:55:29.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 22:55:29 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.753
+      "heat": 0.738
     },
     {
       "title": "恒生科技指数盘中涨超3% 腾讯控股涨超6%",
@@ -2762,22 +2689,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.751
+      "heat": 0.733
     },
     {
-      "title": "消费理性化、悦己化、日常化——五粮液如何接住这届消费者？",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KNnV6MzFjbkFOY2VZaVN3TFF6VkdobE9vZjA5OWF2cDY5T1lLenVUcUNnWTFybXV0UEZqcWZ4WmJKdDFHdjBuT1poVkpLZGVMX2ZoTVkxNkNiRElLOVNDR3BkZnNvYjd3NTBmOTFn?oc=5",
-      "source": "新浪财经",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-23T03:01:25.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 03:01:25 GMT",
-      "category": "行业",
+      "title": "腾讯控股(00700)出现大手买入3.44万股，成交价$352.2，涉资1.212千万 - AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBydG9SV0xGd3BtcVBvVkxEQ2p5cDFmdktKalo4bmUtcWxrbGd1dDkxazhud0Eza3N3aGxkTkNKSDJyVFVqMVpyZnNEM2FkUzJ5Q1c3NWhILXN1MDM0dExMOWFlNnF4S1owOFBLWFJrazQ?oc=5",
+      "source": "Google",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-12-29T02:04:50.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 02:04:50 GMT",
+      "category": "其他",
       "alert": null,
       "alertWords": [],
-      "sourceWeight": 3,
+      "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.75
+      "heat": 0.732
     },
     {
       "title": "港股大型科网股走强 腾讯涨幅扩大至5%",
@@ -2792,7 +2719,37 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.749
+      "heat": 0.731
+    },
+    {
+      "title": "【网通社快报】理想汽车拟向李想有条件授出1.03亿股购股权",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4weV9fWTQwVWU2eVVMZzE1S1E1RGtyYVhQQUNLMExDeDlSSkRnQmJhTnNzbHFCTFV5RDNlMGI1ZmtfakZtX1c1RTE1QTY?oc=5",
+      "source": "凤凰网",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-29T01:39:05.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 01:39:05 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.728
+    },
+    {
+      "title": "理想汽车(02015.HK)李想拟无偿交回逾1亿股CEO奖励股份美股US Stocks Quote - 外围新闻内容Golbal News Content - AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMk12MDRZTmhkTGlXWHczTmItcGc2RWlzM0dQTFdMM01JR2Itd1hvb0dQOEtKdTE4UWRvOXBZOGFsdDRYRlB0QURGVW1sTDl3SWlRV1FXbk0wRjlCaHk0NExoZk5XMDRkRUNUWFpoUjlMaC04SHp4REZIemdTMENNVEVlc0VqR1otY0xR?oc=5",
+      "source": "Google",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-29T01:22:00.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 01:22:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.725
     },
     {
       "title": "中国建筑目标价涨幅超40%，贵州茅台、长鑫科技等股获推荐｜券商评级观察",
@@ -2807,22 +2764,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.743
-    },
-    {
-      "title": "1个人、8天回款、年增长超40%：安徽老字号茶企的拼多多经营“极简公式”",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PdlBLaE54VEFZbmo2TTA0U3hVcGVGX1A1QTl2T2ZMMTdWMTZWV3hGcnN3NHdfZVBVY3JDbDFRYnlyNjRXVE9GT2VGNnNPUVBMQmJ3dUJJdURKdw?oc=5",
-      "source": "中安在线",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-28T21:56:00.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 21:56:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.742
+      "heat": 0.725
     },
     {
       "title": "港股大型科网股走强 腾讯控股和阿里巴巴均涨超4%",
@@ -2837,22 +2779,97 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 2,
-      "heat": 0.732
+      "heat": 0.716
     },
     {
-      "title": "从“稳”到“进”：一场经销商大会里的五粮液方法论",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rdVJibm5fTmtJQmhZSmJUcmw5S2xxMDRqM2Fkb2FLVjlLWHUzRTZMVHpiTEtCOFQ4M2NuTWdsTWluTTVPcUQwQmFyUlpuOTk5d2NGc0FXdHlpT0dYa1dOeg?oc=5",
-      "source": "东方财富",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-22T20:10:13.000Z",
-      "pubRaw": "Tue, 22 Dec 2026 20:10:13 GMT",
+      "title": "理想i6换连山电池，11月销量21854辆占一半",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcERlNWpoVk1ldWE1eUNYMG55dERmZDZGaUhsNUNrdnZQZFdSd25PaVhRTUNRTy1uMDV1a21kZW5uZ3VOSGx3ZmZKUVpBM3MtTUNJQkJORTlncG8?oc=5",
+      "source": "汽车之家",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-29T00:14:43.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 00:14:43 GMT",
+      "category": "关键变量",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.714
+    },
+    {
+      "title": "理想汽车拟推2027年股份激励计划，建议向李想授出购股权",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwbVJoSHhyTXFhekh5cElCMXhuRUNkQU9vaU5XazRaN2V5N0ZsV2NZUEp0VmtaendBdkM4WFpyZi1PMGtzRTYyUkQ0NGo?oc=5",
+      "source": "凤凰网科技",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-29T00:04:57.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 00:04:57 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
-      "sourceWeight": 3,
+      "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.726
+      "heat": 0.712
+    },
+    {
+      "title": "放弃宁德时代，7天还能卖51300辆？理想新车，给友商上了一堂大课",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16VjBFczFzQVRZaDRMaXNqLURMNUd3YURYcjVZa1VQZm9uZjdwY3NiWGZmeWhRVHhfNlVRNWl0bWJ6VEdVQnI1U1hIci05Y1Z1UUUyT2VSeDhxeTA?oc=5",
+      "source": "汽车之家",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-29T00:04:43.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 00:04:43 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.712
+    },
+    {
+      "title": "泡泡玛特的下一只羊 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tVnplaXE3WmlzZXVzVlpXa2JUTGlqS3d0em5ONkk5Q1d4bVFDOXFLTUp6U3NRblZpa29pd25TMU9Rb3hIcDFRS0l4Y2kxalV6MnZlenREZVZBbUM5WXhjRA?oc=5",
+      "source": "Google",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-29T00:01:45.000Z",
+      "pubRaw": "Tue, 29 Dec 2026 00:01:45 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.712
+    },
+    {
+      "title": "理想原智驾一把手郎咸朋加盟新石器！",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ob0t4YjBOOFV4OVNwUFNZWUZMSG44ZTFhaFNveHA0emFnZWJqeU9pVVBZMUIzbm12VjhmdUJBVGtobVl2M3hSaF9JdEM5QQ?oc=5",
+      "source": "车东西",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-28T22:55:29.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 22:55:29 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.701
+    },
+    {
+      "title": "1个人、8天回款、年增长超40%：安徽老字号茶企的拼多多经营“极简公式”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PdlBLaE54VEFZbmo2TTA0U3hVcGVGX1A1QTl2T2ZMMTdWMTZWV3hGcnN3NHdfZVBVY3JDbDFRYnlyNjRXVE9GT2VGNnNPUVBMQmJ3dUJJdURKdw?oc=5",
+      "source": "中安在线",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-28T21:56:00.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 21:56:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.692
     },
     {
       "title": "贵州茅台2027年将按季度审查酱香酒配额",
@@ -2867,37 +2884,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.725
-    },
-    {
-      "title": "拼多多“千亿扶持”重投“中华老字号”",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lbmVjcDdhU0szWmFXcURFbmFIQ1hLamNSd0VyRUtnT2RNdXFBYnVDWm02RlJkb2QyMWFobzVrZGRENjdSemxKMzREaVF5Sm45Y2RydDBuN1hJUEQwWmI1T3BKbmh0YnA4Ykl2NDJ6bVFOMUk?oc=5",
-      "source": "新浪军事",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-28T15:32:39.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 15:32:39 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.681
-    },
-    {
-      "title": "贵州茅台将2027年经销商最高佣金率上调至8%",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc21veXo2Sk9tMVJ3RmVhZ1V6d2EyTEd0dHpvb0k5TTFDQ2RidnBrdWl6OGQ5RnVKeXJISWhSYzh2YmRreDl1OGctNWtQckdUamVXT25zYms1VTZrd1VqeFkwcmI5ZG9YSGE2WEZHWUpZOExtc3FtZ280NUh5eFBqZ1ZYbGcwUW1xZVQyRjVpYnNzZ19HSklHLXU5R1BWVHpNSDdiNW0wNmdGWGZjdFhGSnc5dUrSAboBQVVfeXFMTlBERGlBNVdiYTBJR1RNX3FzUmczZVcxME5vWUE5cVlNZHhLNF96NzFCZ2lDbEV3V3R4WjMtaUo5cTM4THp0aG5hUDRjaWdrSDh6Rlo5Q2FXalZYMXRwY2p5bS1lSEc5QU9QZndjZEs3Z2pWXzBBWHl4MUFhVFltc0prUEI3ME5yN2xpTFVTTDFqSldOSEdWTXdock9FZmNBMEM1MEkwX1Zza2xEUDQ2VkhIT3ExN0ZDcFl3?oc=5",
-      "source": "Vinetur",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-28T14:27:56.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 14:27:56 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.671
+      "heat": 0.677
     },
     {
       "title": "拼多多客服热线即将升级，60岁以上老人来电优先转人工",
@@ -2912,52 +2899,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 2,
-      "heat": 0.659
+      "heat": 0.645
     },
     {
-      "title": "V3生鲜平替山姆：拼多多国内的确定性在变强",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81aUdtbHVBSkprS2ctOGN5YlY2TDlTbTlxUEVHNVNXSVpJN1VCS1ktU2Y0RjNJNjZvWHdRREdNTV90TXJYdWlZSzhWaHIzVDhQMjJydEd3?oc=5",
-      "source": "雪球",
+      "title": "拼多多“千亿扶持”重投“中华老字号”",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lbmVjcDdhU0szWmFXcURFbmFIQ1hLamNSd0VyRUtnT2RNdXFBYnVDWm02RlJkb2QyMWFobzVrZGRENjdSemxKMzREaVF5Sm45Y2RydDBuN1hJUEQwWmI1T3BKbmh0YnA4Ykl2NDJ6bVFOMUk?oc=5",
+      "source": "新浪军事",
       "company": "拼多多",
       "code": "PDD",
-      "pubDate": "2026-12-28T12:45:00.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 12:45:00 GMT",
+      "pubDate": "2026-12-28T15:32:39.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 15:32:39 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.657
-    },
-    {
-      "title": "华西证券：控股股东老窖集团拟转让4.90%股份 实控人不变",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWhHN3IzcTBjbEhvSE92Z3FOWjg4YmhsZEFqcTdwc3hDUHBvM04zNFhYbDItUXg5ME1xYUhmUE9BMjY4bGFzcUphc0JCcjlfb3pLLXVxLVZqMUNnNTE1VGE3TTFlM0JqSVZxRTJfNEdfdTRUQnBhMVlfejBtQXJXMg?oc=5",
-      "source": "经济参考报",
-      "company": "泸州老窖",
-      "code": "000568.SZ",
-      "pubDate": "2026-12-28T12:38:58.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 12:38:58 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.656
-    },
-    {
-      "title": "2027年贵州茅台酱香酒全国渠道商会召开",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EWjhlS0FubnlZdkNqQTQwOEpSMXJyWUFvbWlUbWRXZUdmenZ3VDBXbU5IN2QyN2dtR2toVndzU0Rwb25FQXprUm1ldmlQU3BGeFZEbXpCVFlnWjBRYm9ZcEY5OS1Sc3o1cHoxNVo1bzkyUlR1MG5CVQ?oc=5",
-      "source": "证券日报",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-28T12:15:00.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 12:15:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.653
+      "heat": 0.638
     },
     {
       "title": "贵州茅台回应张雪机车求购茅台酒",
@@ -2972,7 +2929,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.65
+      "heat": 0.636
+    },
+    {
+      "title": "贵州茅台将2027年经销商最高佣金率上调至8%",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc21veXo2Sk9tMVJ3RmVhZ1V6d2EyTEd0dHpvb0k5TTFDQ2RidnBrdWl6OGQ5RnVKeXJISWhSYzh2YmRreDl1OGctNWtQckdUamVXT25zYms1VTZrd1VqeFkwcmI5ZG9YSGE2WEZHWUpZOExtc3FtZ280NUh5eFBqZ1ZYbGcwUW1xZVQyRjVpYnNzZ19HSklHLXU5R1BWVHpNSDdiNW0wNmdGWGZjdFhGSnc5dUrSAboBQVVfeXFMTlBERGlBNVdiYTBJR1RNX3FzUmczZVcxME5vWUE5cVlNZHhLNF96NzFCZ2lDbEV3V3R4WjMtaUo5cTM4THp0aG5hUDRjaWdrSDh6Rlo5Q2FXalZYMXRwY2p5bS1lSEc5QU9QZndjZEs3Z2pWXzBBWHl4MUFhVFltc0prUEI3ME5yN2xpTFVTTDFqSldOSEdWTXdock9FZmNBMEM1MEkwX1Zza2xEUDQ2VkhIT3ExN0ZDcFl3?oc=5",
+      "source": "Vinetur",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-28T14:27:56.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 14:27:56 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.63
     },
     {
       "title": "守纯粹本味 登智造高地 泸州老窖交出高质量数智答卷",
@@ -2987,22 +2959,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.642
-    },
-    {
-      "title": "腾讯控股(00700)出现大手买入1.46万股，成交价$352.4，涉资514.504万 - AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iTUxXZXl2enFiMXBaVGxZbE1pVmtSUEtnSDJrU2VoQ3gxRkQzbTY3b3hoV1hTbFl5OE1GN2VjYmlhb0NOajdQRUVoWDJQN0lQU2tZbHRlNjdXZWdlek5xMjZnZUx4UmV4NF9jdUN6Ukc?oc=5",
-      "source": "Google",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-28T10:03:41.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 10:03:41 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.635
+      "heat": 0.629
     },
     {
       "title": "泸州老窖荣登新浪财经“2026中国企业ESG百强”榜单",
@@ -3017,7 +2974,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.635
+      "heat": 0.623
     },
     {
       "title": "王一博代言五粮液一见倾心，卖得怎么样？",
@@ -3032,7 +2989,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.635
+      "heat": 0.622
     },
     {
       "title": "首推年卡928元一张、限量1万张，泡泡玛特城市乐园在算什么账？",
@@ -3047,7 +3004,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.633
+      "heat": 0.62
     },
     {
       "title": "花旗：腾讯控股维持“买入”评级 续予目标价629港元",
@@ -3062,7 +3019,174 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.632
+      "heat": 0.619
+    },
+    {
+      "title": "V3生鲜平替山姆：拼多多国内的确定性在变强",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81aUdtbHVBSkprS2ctOGN5YlY2TDlTbTlxUEVHNVNXSVpJN1VCS1ktU2Y0RjNJNjZvWHdRREdNTV90TXJYdWlZSzhWaHIzVDhQMjJydEd3?oc=5",
+      "source": "雪球",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-28T12:45:00.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 12:45:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.617
+    },
+    {
+      "title": "华西证券：控股股东老窖集团拟转让4.90%股份 实控人不变",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWhHN3IzcTBjbEhvSE92Z3FOWjg4YmhsZEFqcTdwc3hDUHBvM04zNFhYbDItUXg5ME1xYUhmUE9BMjY4bGFzcUphc0JCcjlfb3pLLXVxLVZqMUNnNTE1VGE3TTFlM0JqSVZxRTJfNEdfdTRUQnBhMVlfejBtQXJXMg?oc=5",
+      "source": "经济参考报",
+      "company": "泸州老窖",
+      "code": "000568.SZ",
+      "pubDate": "2026-12-28T12:38:58.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 12:38:58 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.616
+    },
+    {
+      "title": "2027年贵州茅台酱香酒全国渠道商会召开",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EWjhlS0FubnlZdkNqQTQwOEpSMXJyWUFvbWlUbWRXZUdmenZ3VDBXbU5IN2QyN2dtR2toVndzU0Rwb25FQXprUm1ldmlQU3BGeFZEbXpCVFlnWjBRYm9ZcEY5OS1Sc3o1cHoxNVo1bzkyUlR1MG5CVQ?oc=5",
+      "source": "证券日报",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-28T12:15:00.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 12:15:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.613
+    },
+    {
+      "title": "今年渠道库存完成出清，茅台酱香酒定调明年市场工作任务",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NTWxYSmR2RmFhTHVJTzdnUDhRZ1NiamVHNmUxQ0hUT2NWaUE3a2NSSXFFTHpJdDZnNlFjbks3ODVDTXJqMkFXSkVMWVQ1N1Ffb0ZLTjlWX1Ntd2oxOHJyMF9va0wwQUlWaGF1TDN2bkNtQQ?oc=5",
+      "source": "东方财富",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-21T08:00:00.000Z",
+      "pubRaw": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "category": "关键变量",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.61
+    },
+    {
+      "title": "港股泡泡玛特涨超5%",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkZTNFQm1OYXc2SElWVFhBZzk2Z2NpM3NsdGJXdnY0Z1pXWUc1VFp3akxuSTRYcDhDa2QxRHpxS3lSWTRsSm1Nc2NrM3ZKdFhvZlFiY0RNRWZjMkVLOVM4Rw?oc=5",
+      "source": "东方财富",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-21T07:28:54.000Z",
+      "pubRaw": "Mon, 21 Dec 2026 07:28:54 GMT",
+      "category": "股价",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.608
+    },
+    {
+      "title": "腾讯控股(00700)出现大手买入1.46万股，成交价$352.4，涉资514.504万 - AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iTUxXZXl2enFiMXBaVGxZbE1pVmtSUEtnSDJrU2VoQ3gxRkQzbTY3b3hoV1hTbFl5OE1GN2VjYmlhb0NOajdQRUVoWDJQN0lQU2tZbHRlNjdXZWdlek5xMjZnZUx4UmV4NF9jdUN6Ukc?oc=5",
+      "source": "Google",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-12-28T10:03:41.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 10:03:41 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.598
+    },
+    {
+      "title": "贵州茅台酒六省区渠道商座谈会召开",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZDVhdzVKOFJnMGdPVFdmZ3VSdERnRzREeG1adFRGTl95UnpyVE53T1pmemI5bEpFSnRMWS1Ec2FOY0taV0xuUWJsYWgtbTJENDAxQ2thRF9EOFNUNkxxSWtEQVd5VzF4bHU5cm9MZFRRckUtSUFDNEFPUU1jSWg2eEZsYllPZw?oc=5",
+      "source": "新华网",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-21T03:13:43.000Z",
+      "pubRaw": "Mon, 21 Dec 2026 03:13:43 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.598
+    },
+    {
+      "title": "2026年贵州茅台酒市场工作会召开",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVZEMW01VXlhcWlYRzNMTHRLMTVDalBJVWUyTU5OLWpaaWYwQ0FwYlh0S0pabEdvRkktT1YxNlNaN294TUFIN3M3VjhMM3MyeUduUWg2V2NJNDEzMC1TTGF1TzFDMjlKczgzNjRMZlhlMTQ1SFJMY1JqVzdublk5NWJ6US1BZw?oc=5",
+      "source": "新华网",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-21T03:13:40.000Z",
+      "pubRaw": "Mon, 21 Dec 2026 03:13:40 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.598
+    },
+    {
+      "title": "三十载之约，看五粮液如何“破局启新”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiRjJ5d0JRSXNXTUd2VjJJbFlhVGczUUdQMHkxNUY3ZnRROHVHYXExNkZLbUtSSENISUxOUDdLMW5IYWo4ZlAyYWRmbjlPemFjNDJtd1d3VHFxZU55MjJid2diWjQ?oc=5",
+      "source": "新京报",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-21T02:15:00.000Z",
+      "pubRaw": "Mon, 21 Dec 2026 02:15:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.596
+    },
+    {
+      "title": "一场经销商大会，五粮液的营销策略有何变化？",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1N2J5NXN5UDAyTkUwZEthWUhWNWxwbFVxWWRjTk9lSW84aFEzSlNjdnhVY1BrUW4zcVhXYjJzajVmZ2J0RzFYMVR5dkFJTDJlUlVnZWRMbjczTFY4NUJfTEN5VjBLdw?oc=5",
+      "source": "东方财富",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-21T01:52:47.000Z",
+      "pubRaw": "Mon, 21 Dec 2026 01:52:47 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.595
+    },
+    {
+      "title": "主动ETF最新持仓：贵州茅台稳居重仓榜首，中国广核获大幅增持",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZU5EUXdCZE9JamhnSXlzbWdlQ25rTldVWmExdGljZ0VwbmVlRk8xV1lNa19Oci1GbVB6NUFrT0pOTUEyNHE0T3c1b2pEMk9oakxCSXdET25Dc3ZnTGM4VTRKTE9JT3otOHRVblRzUklsUENaZWZxS1g5clYxX2VyLS1wWnBfeHVyaVNESw?oc=5",
+      "source": "21财经",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-21T01:30:00.000Z",
+      "pubRaw": "Mon, 21 Dec 2026 01:30:00 GMT",
+      "category": "其他",
+      "alert": "pos",
+      "alertWords": [
+        "增持"
+      ],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.595
     },
     {
       "title": "泡泡玛特(09992.HK)周一斥约3,882万元回购28万股财经新闻Financial News - AASTOCKS.com",
@@ -3079,157 +3203,7 @@
       ],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.631
-    },
-    {
-      "title": "泡泡玛特城市乐园“POP LAND奇遇焕新”入选2026“文旅好品牌”企业案例",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekxjLVJBcmd3dzVPUmFTaGh5VDFJRWJTdlZPZ1JkcjMxY2RkTGJJZ2RzMjVnS0VyejJlUUhqUXpMa1dMXzFfaGtyMkxoOUxfOEE?oc=5",
-      "source": "凤凰网",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-12-28T09:00:35.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 09:00:35 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.627
-    },
-    {
-      "title": "从“压货”到“赛马”，“股王”贵州茅台还能涨吗？",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Uc3Z0UFJPS19xYU15LWJmSDZPOFByakdjVmtKeGtZQnVLeFdvTVhCQjZNMVZ6Y3YxaFNkZXZ4d2VCcXY1dnpjRzYxWTZrQQ?oc=5",
-      "source": "川观新闻",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-28T08:50:00.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 08:50:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.626
-    },
-    {
-      "title": "今年渠道库存完成出清，茅台酱香酒定调明年市场工作任务",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NTWxYSmR2RmFhTHVJTzdnUDhRZ1NiamVHNmUxQ0hUT2NWaUE3a2NSSXFFTHpJdDZnNlFjbks3ODVDTXJqMkFXSkVMWVQ1N1Ffb0ZLTjlWX1Ntd2oxOHJyMF9va0wwQUlWaGF1TDN2bkNtQQ?oc=5",
-      "source": "东方财富",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-21T08:00:00.000Z",
-      "pubRaw": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "category": "关键变量",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.622
-    },
-    {
-      "title": "理想汽车原自动驾驶负责人郎咸朋加盟无人物流车公司新石器",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlRXZIei1wWXNadXRuSlYxM2VwYWJHdHBSYXdCTzFaT2ljWUdIeHFOdDlMNjJPdVNrUlJkbEpZRXdnSlU0M01MNlZid21aS25zR2FQaGNQdDJrQ1RlS2h6NFM5aw?oc=5",
-      "source": "中国经营网",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-28T07:25:00.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 07:25:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.616
-    },
-    {
-      "title": "贵州茅台酒六省区渠道商座谈会召开",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZDVhdzVKOFJnMGdPVFdmZ3VSdERnRzREeG1adFRGTl95UnpyVE53T1pmemI5bEpFSnRMWS1Ec2FOY0taV0xuUWJsYWgtbTJENDAxQ2thRF9EOFNUNkxxSWtEQVd5VzF4bHU5cm9MZFRRckUtSUFDNEFPUU1jSWg2eEZsYllPZw?oc=5",
-      "source": "新华网",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-21T03:13:43.000Z",
-      "pubRaw": "Mon, 21 Dec 2026 03:13:43 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.61
-    },
-    {
-      "title": "2026年贵州茅台酒市场工作会召开",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVZEMW01VXlhcWlYRzNMTHRLMTVDalBJVWUyTU5OLWpaaWYwQ0FwYlh0S0pabEdvRkktT1YxNlNaN294TUFIN3M3VjhMM3MyeUduUWg2V2NJNDEzMC1TTGF1TzFDMjlKczgzNjRMZlhlMTQ1SFJMY1JqVzdublk5NWJ6US1BZw?oc=5",
-      "source": "新华网",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-21T03:13:40.000Z",
-      "pubRaw": "Mon, 21 Dec 2026 03:13:40 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.61
-    },
-    {
-      "title": "三十载之约，看五粮液如何“破局启新”",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiRjJ5d0JRSXNXTUd2VjJJbFlhVGczUUdQMHkxNUY3ZnRROHVHYXExNkZLbUtSSENISUxOUDdLMW5IYWo4ZlAyYWRmbjlPemFjNDJtd1d3VHFxZU55MjJid2diWjQ?oc=5",
-      "source": "新京报",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-21T02:15:00.000Z",
-      "pubRaw": "Mon, 21 Dec 2026 02:15:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.608
-    },
-    {
-      "title": "新石器确认理想汽车原智驾负责人郎咸朋加盟，出任技术合伙人",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WbnpQcnlhMXlVc1MydEJNQUR3YlcwUUR0c2VkVnlBS0FCZTh5d2VTakVoOUE0Rmp3cWxDZDhkdjRaVkZ0OU5oWmFtMTQwYlFNQXdYbXRyMDNPQ0k?oc=5",
-      "source": "汽车之家",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-28T06:11:20.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 06:11:20 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.607
-    },
-    {
-      "title": "一场经销商大会，五粮液的营销策略有何变化？",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1N2J5NXN5UDAyTkUwZEthWUhWNWxwbFVxWWRjTk9lSW84aFEzSlNjdnhVY1BrUW4zcVhXYjJzajVmZ2J0RzFYMVR5dkFJTDJlUlVnZWRMbjczTFY4NUJfTEN5VjBLdw?oc=5",
-      "source": "东方财富",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-21T01:52:47.000Z",
-      "pubRaw": "Mon, 21 Dec 2026 01:52:47 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.607
-    },
-    {
-      "title": "腾讯控股(00700)出现大手卖出1.53万股，成交价$352.0，涉资538.56万 - AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9acXR0azNTZFFEQkp4VE1jbGI0U3QxTjVCdkJ0d0taNjBFM0FkOXV1Vlp4M2hvc2JfTWxwdFVMN2pZWlRzZktGdllkM0NNcnlTS1NnWHJidGtKZlRrdk5pcFBqbkxfcFZOX0NZQnJ1UlM?oc=5",
-      "source": "Google",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-28T06:03:39.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 06:03:39 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.606
+      "heat": 0.594
     },
     {
       "title": "摩根大通上调贵州茅台目标价，近期股价走高，哪些基金加仓？",
@@ -3244,7 +3218,82 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.606
+      "heat": 0.594
+    },
+    {
+      "title": "泡泡玛特城市乐园“POP LAND奇遇焕新”入选2026“文旅好品牌”企业案例",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekxjLVJBcmd3dzVPUmFTaGh5VDFJRWJTdlZPZ1JkcjMxY2RkTGJJZ2RzMjVnS0VyejJlUUhqUXpMa1dMXzFfaGtyMkxoOUxfOEE?oc=5",
+      "source": "凤凰网",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-28T09:00:35.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 09:00:35 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.591
+    },
+    {
+      "title": "从“压货”到“赛马”，“股王”贵州茅台还能涨吗？",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Uc3Z0UFJPS19xYU15LWJmSDZPOFByakdjVmtKeGtZQnVLeFdvTVhCQjZNMVZ6Y3YxaFNkZXZ4d2VCcXY1dnpjRzYxWTZrQQ?oc=5",
+      "source": "川观新闻",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-28T08:50:00.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 08:50:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.59
+    },
+    {
+      "title": "理想汽车原自动驾驶负责人郎咸朋加盟无人物流车公司新石器",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlRXZIei1wWXNadXRuSlYxM2VwYWJHdHBSYXdCTzFaT2ljWUdIeHFOdDlMNjJPdVNrUlJkbEpZRXdnSlU0M01MNlZid21aS25zR2FQaGNQdDJrQ1RlS2h6NFM5aw?oc=5",
+      "source": "中国经营网",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-28T07:25:00.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 07:25:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.581
+    },
+    {
+      "title": "新石器确认理想汽车原智驾负责人郎咸朋加盟，出任技术合伙人",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WbnpQcnlhMXlVc1MydEJNQUR3YlcwUUR0c2VkVnlBS0FCZTh5d2VTakVoOUE0Rmp3cWxDZDhkdjRaVkZ0OU5oWmFtMTQwYlFNQXdYbXRyMDNPQ0k?oc=5",
+      "source": "汽车之家",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-28T06:11:20.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 06:11:20 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.573
+    },
+    {
+      "title": "腾讯控股(00700)出现大手卖出1.53万股，成交价$352.0，涉资538.56万 - AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9acXR0azNTZFFEQkp4VE1jbGI0U3QxTjVCdkJ0d0taNjBFM0FkOXV1Vlp4M2hvc2JfTWxwdFVMN2pZWlRzZktGdllkM0NNcnlTS1NnWHJidGtKZlRrdk5pcFBqbkxfcFZOX0NZQnJ1UlM?oc=5",
+      "source": "Google",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-12-28T06:03:39.000Z",
+      "pubRaw": "Mon, 28 Dec 2026 06:03:39 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.572
     },
     {
       "title": "腾讯控股(00700)出现大手买入2.4万股，成交价$351.2，涉资842.88万 - AASTOCKS.com",
@@ -3259,22 +3308,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.603
-    },
-    {
-      "title": "西安泡泡玛特、瑞幸、达美乐兼职招聘来了",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81TGRPSjgtNl9ZV1FtTWEwS0RsdE1sM0xlcnFQbjF4bzRrY2VCNnhRR3FiQl9Ba0RfRVdpTDdJSTFQRC1jY2ZkYkdMODU?oc=5",
-      "source": "凤凰网",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-12-28T03:59:00.000Z",
-      "pubRaw": "Mon, 28 Dec 2026 03:59:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.592
+      "heat": 0.569
     },
     {
       "title": "腾讯控股(00700)出现大手买入1.9万股，成交价$353.0，涉资670.7万 - AASTOCKS.com",
@@ -3289,7 +3323,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.59
+      "heat": 0.558
     },
     {
       "title": "腾讯控股(00700)出现大手卖出1.54万股，成交价$353.8，涉资544.852万 - AASTOCKS.com",
@@ -3304,7 +3338,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.585
+      "heat": 0.554
     },
     {
       "title": "腾讯控股(00700)出现大手卖出1.74万股，成交价$355.8，涉资619.092万 - AASTOCKS.com",
@@ -3319,7 +3353,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.579
+      "heat": 0.548
     },
     {
       "title": "泸州老窖（000568）12月25日主力资金净买入1.44亿元",
@@ -3334,7 +3368,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.573
+      "heat": 0.542
     },
     {
       "title": "浙江老板的拼多多生意经：“微痛点”里找商机 半年卖爆13万条裤子",
@@ -3349,22 +3383,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.569
-    },
-    {
-      "title": "腾讯控股(00700)_腾讯控股怎么样 - 热门讨论",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rdkpOQ0VxUzJJN3gwOVBaVDN5ak16SnlKWnFwNTdfOXBLTS1jWlMxcXF2QjVEcDBraWFWTGxHRU5rX2RFaDJlQkZHcVpDd2JndDdYWGdR?oc=5",
-      "source": "雪球",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-27T21:36:32.000Z",
-      "pubRaw": "Sun, 27 Dec 2026 21:36:32 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.552
+      "heat": 0.539
     },
     {
       "title": "泡泡玛特美国首家旗舰店开业，段永平与王宁同台剪彩",
@@ -3379,22 +3398,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.536
+      "heat": 0.527
     },
     {
-      "title": "12月18日，泸州老窖下跌0.10%，解码当前机构状态 - www.9fzt.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMzJvR1h5RWR2aW9WUGU3VGZFbjNyMDhaMnNmUURHTFFwMUxBRThXZ0xQc2g3bmFyY21MZ01iUDBmRF93cGRpN0M1NmJqWE9CZzlyMU9JZEJ6WVRPUmNaMXJPTDdDWTQtZHVIVFFtUkt3V2c5TUpkeklBa21HMVptUWE1WQ?oc=5",
-      "source": "Google",
-      "company": "泸州老窖",
-      "code": "000568.SZ",
-      "pubDate": "2026-12-27T18:40:05.000Z",
-      "pubRaw": "Sun, 27 Dec 2026 18:40:05 GMT",
+      "title": "腾讯控股(00700)_腾讯控股怎么样 - 热门讨论",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rdkpOQ0VxUzJJN3gwOVBaVDN5ak16SnlKWnFwNTdfOXBLTS1jWlMxcXF2QjVEcDBraWFWTGxHRU5rX2RFaDJlQkZHcVpDd2JndDdYWGdR?oc=5",
+      "source": "雪球",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-12-27T21:36:32.000Z",
+      "pubRaw": "Sun, 27 Dec 2026 21:36:32 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.535
+      "heat": 0.524
     },
     {
       "title": "五粮液：正式启动F2F同心共创三年行动方案 以长期主义应变行业周期",
@@ -3409,7 +3428,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.527
+      "heat": 0.518
     },
     {
       "title": "中国潮玩品牌泡泡玛特美国首家旗舰店在纽约揭幕",
@@ -3424,7 +3443,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.523
+      "heat": 0.514
+    },
+    {
+      "title": "12月18日，泸州老窖下跌0.10%，解码当前机构状态 - www.9fzt.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMzJvR1h5RWR2aW9WUGU3VGZFbjNyMDhaMnNmUURHTFFwMUxBRThXZ0xQc2g3bmFyY21MZ01iUDBmRF93cGRpN0M1NmJqWE9CZzlyMU9JZEJ6WVRPUmNaMXJPTDdDWTQtZHVIVFFtUkt3V2c5TUpkeklBa21HMVptUWE1WQ?oc=5",
+      "source": "Google",
+      "company": "泸州老窖",
+      "code": "000568.SZ",
+      "pubDate": "2026-12-27T18:40:05.000Z",
+      "pubRaw": "Sun, 27 Dec 2026 18:40:05 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.509
     },
     {
       "title": "五粮液密集落子硬科技",
@@ -3439,7 +3473,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.507
+      "heat": 0.499
     },
     {
       "title": "五粮液12·18大会定调2027：启动F2F同心共创三年行动方案",
@@ -3454,7 +3488,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.494
+      "heat": 0.486
     },
     {
       "title": "五粮液瞄准真实动销，押注年轻消费",
@@ -3469,7 +3503,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.493
+      "heat": 0.485
     },
     {
       "title": "一年卖了5亿！五粮液低度白酒，找来王一博代言",
@@ -3484,22 +3518,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.49
-    },
-    {
-      "title": "拼多多将自动收货缩至8天 叠加申诉优赔 商家保障成闭环 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IWGdISzl5MkVvVnp4aEptanFoTElFNHV5VlRid05ULU1QWWFPdk13bFB5T2g5OEp1YzgyS0xha1BNalJZUl8zZTJpRl80MjlWdkZERzlxWDYyMTV2aHNIXw?oc=5",
-      "source": "Google",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-27T09:05:10.000Z",
-      "pubRaw": "Sun, 27 Dec 2026 09:05:10 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.487
+      "heat": 0.482
     },
     {
       "title": "12家上市公司集体分红，贵州茅台将派320亿元超大红包",
@@ -3516,7 +3535,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.484
+      "heat": 0.476
     },
     {
       "title": "五粮液12·18大会官宣：王一博出任 “一见倾心” 全球代言人，主力款价格单瓶399元",
@@ -3531,22 +3550,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.484
+      "heat": 0.476
     },
     {
-      "title": "段永平说”收回不投泡泡玛特的说法”——一个物理学类比背后的投资思考。",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jbG9xOUxFb1pzdXhLaWhxeFgzODZUcFlmQ2x5anMtRFpxRUlSdkZMY1kzOW42d3lmOEprWDI1QkViRWwyZVpaLVVNRjdpMHViNTZxSVhB?oc=5",
-      "source": "雪球",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-12-27T07:16:54.000Z",
-      "pubRaw": "Sun, 27 Dec 2026 07:16:54 GMT",
+      "title": "拼多多将自动收货缩至8天 叠加申诉优赔 商家保障成闭环 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IWGdISzl5MkVvVnp4aEptanFoTElFNHV5VlRid05ULU1QWWFPdk13bFB5T2g5OEp1YzgyS0xha1BNalJZUl8zZTJpRl80MjlWdkZERzlxWDYyMTV2aHNIXw?oc=5",
+      "source": "Google",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-27T09:05:10.000Z",
+      "pubRaw": "Sun, 27 Dec 2026 09:05:10 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.479
+      "heat": 0.465
     },
     {
       "title": "泡泡玛特于12月17日回购价值3880万港元的股份",
@@ -3563,22 +3582,22 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.467
+      "heat": 0.46
     },
     {
-      "title": "茅台明确代售制“赛马”规则，渠道商佣金最高档提至8% - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IZFR0Z0JNWWd3VF9kYWZhellQbUdzb1VuTVhoUURscVdVWjBzajB2QkJDUTRDRHREMnJmLUlzTklGODkxT01YazR2N2ZkN1FXNUEwU1pxbU5kSkxIN1ZNVA?oc=5",
-      "source": "Google",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-27T00:58:19.000Z",
-      "pubRaw": "Sun, 27 Dec 2026 00:58:19 GMT",
+      "title": "段永平说”收回不投泡泡玛特的说法”——一个物理学类比背后的投资思考。",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jbG9xOUxFb1pzdXhLaWhxeFgzODZUcFlmQ2x5anMtRFpxRUlSdkZMY1kzOW42d3lmOEprWDI1QkViRWwyZVpaLVVNRjdpMHViNTZxSVhB?oc=5",
+      "source": "雪球",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-27T07:16:54.000Z",
+      "pubRaw": "Sun, 27 Dec 2026 07:16:54 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.453
+      "heat": 0.458
     },
     {
       "title": "五粮液集团原董事长李曙光一审获刑14年",
@@ -3593,7 +3612,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.451
+      "heat": 0.444
     },
     {
       "title": "李曙光一审获刑14年，曾任五粮液集团董事长",
@@ -3608,7 +3627,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.451
+      "heat": 0.444
     },
     {
       "title": "五粮液原董事长李曙光，一审获刑14年",
@@ -3623,7 +3642,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.451
+      "heat": 0.444
     },
     {
       "title": "泸州老窖这场年终智库会，回答了新周期白酒行业如何行稳致远",
@@ -3638,7 +3657,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.451
+      "heat": 0.444
     },
     {
       "title": "黄峥拟减持拼多多5.81亿元背后：从规模“狂飙突进”到营收“触顶”",
@@ -3655,7 +3674,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.451
+      "heat": 0.444
     },
     {
       "title": "快手、抖音、红果、哔哩哔哩、拼多多、大众点评等8家平台被点名",
@@ -3670,67 +3689,37 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.451
+      "heat": 0.444
     },
     {
-      "title": "理想L6能否延续理想汽车的销量神话？",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53TWw4a2ZzbW5NYi1vc1dERmM5andZdkt4WU9hUmhGaHBmbVhyTkQ4aFZfckUxanZGMHh6UUlpQUM0X2ExWUhhSmtEWEN1dHRWWW40X3lka3o?oc=5",
-      "source": "汽车之家",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-26T18:51:00.000Z",
-      "pubRaw": "Sat, 26 Dec 2026 18:51:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.43
-    },
-    {
-      "title": "理想汽车OTA 8.7版本更新 智能辅助驾驶行车泊车体验升级",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tOXpILTlYX0pTTThLN3RRemhrZ1RsbHhHZlRMSkpwRUVaT09FVXZQWXE3azZIeWhiajdhZWVGRHRsdFVPWEFFZTVhZWNjbTIxX1kyM2Rhc0JMOW14Z2c?oc=5",
-      "source": "汽车之家",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-26T18:40:25.000Z",
-      "pubRaw": "Sat, 26 Dec 2026 18:40:25 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.43
-    },
-    {
-      "title": "“信心比黄金更重要”：茅台给渠道商吃下一枚定心丸",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oNTd4M01jNGVrVUgzbVd5Vl9zcS1MeGFBbWwzd0JmWWoxTm9vTGw1QU1ZbUs2dTYtNm1EUXp1VkNqY080OFhUbVlJNXdPM3U1YTY0T1d3ZW9mcFk?oc=5",
-      "source": "蓝鲸财经",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-26T18:12:00.000Z",
-      "pubRaw": "Sat, 26 Dec 2026 18:12:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.428
-    },
-    {
-      "title": "泸州老窖·圣诞特惠",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONktRQzIyYUZ0N1ZuUV9zSktxSFRtMDlROEpXRGJDdm14NUtmb1kxcFFCSFpJcWhCUkR6NnliWGF6Y19qT3VtLV8xQ2U3a3FiR3BDc0JSZDhWMWVqZGlYb0RWYXBsT2FMeUlXUWZ2TGhkR3VEbEFrWU1Ydm1BaDFSWU1nOVhKSU0xdDFlQ0VOcTFzdkVGZG01YnM0Q3RSMGkzaTBKMldEWWk?oc=5",
-      "source": "华人头条",
+      "title": "获得MSCI ESG最高AAA级，泸州老窖给“长期主义”找到了国际语法",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tdGFZQXRJZXpkNk1tQW1raVFLUGxXb1NxYnAyVDdZQXE1Mkc3RTN2SHpndzVIdHdVTjJLXzlTYnNKYmJuZFlWbm1tR2hUU3p6bWRQc0VVbk9zQXVEYlJFZzBTVnZvVzV6c0hOUGFmWQ?oc=5",
+      "source": "新浪财经",
       "company": "泸州老窖",
       "code": "000568.SZ",
-      "pubDate": "2026-12-26T17:01:00.000Z",
-      "pubRaw": "Sat, 26 Dec 2026 17:01:00 GMT",
+      "pubDate": "2026-12-17T03:14:59.000Z",
+      "pubRaw": "Thu, 17 Dec 2026 03:14:59 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.438
+    },
+    {
+      "title": "茅台明确代售制“赛马”规则，渠道商佣金最高档提至8% - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IZFR0Z0JNWWd3VF9kYWZhellQbUdzb1VuTVhoUURscVdVWjBzajB2QkJDUTRDRHREMnJmLUlzTklGODkxT01YazR2N2ZkN1FXNUEwU1pxbU5kSkxIN1ZNVA?oc=5",
+      "source": "Google",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-27T00:58:19.000Z",
+      "pubRaw": "Sun, 27 Dec 2026 00:58:19 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.424
+      "heat": 0.434
     },
     {
       "title": "拼多多“免费送货入村”服务满一年，已覆盖200多个地级市",
@@ -3745,7 +3734,67 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.422
+      "heat": 0.416
+    },
+    {
+      "title": "理想L6能否延续理想汽车的销量神话？",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53TWw4a2ZzbW5NYi1vc1dERmM5andZdkt4WU9hUmhGaHBmbVhyTkQ4aFZfckUxanZGMHh6UUlpQUM0X2ExWUhhSmtEWEN1dHRWWW40X3lka3o?oc=5",
+      "source": "汽车之家",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-26T18:51:00.000Z",
+      "pubRaw": "Sat, 26 Dec 2026 18:51:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.413
+    },
+    {
+      "title": "理想汽车OTA 8.7版本更新 智能辅助驾驶行车泊车体验升级",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tOXpILTlYX0pTTThLN3RRemhrZ1RsbHhHZlRMSkpwRUVaT09FVXZQWXE3azZIeWhiajdhZWVGRHRsdFVPWEFFZTVhZWNjbTIxX1kyM2Rhc0JMOW14Z2c?oc=5",
+      "source": "汽车之家",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-26T18:40:25.000Z",
+      "pubRaw": "Sat, 26 Dec 2026 18:40:25 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.412
+    },
+    {
+      "title": "“信心比黄金更重要”：茅台给渠道商吃下一枚定心丸",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oNTd4M01jNGVrVUgzbVd5Vl9zcS1MeGFBbWwzd0JmWWoxTm9vTGw1QU1ZbUs2dTYtNm1EUXp1VkNqY080OFhUbVlJNXdPM3U1YTY0T1d3ZW9mcFk?oc=5",
+      "source": "蓝鲸财经",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-26T18:12:00.000Z",
+      "pubRaw": "Sat, 26 Dec 2026 18:12:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.411
+    },
+    {
+      "title": "泸州老窖·圣诞特惠",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONktRQzIyYUZ0N1ZuUV9zSktxSFRtMDlROEpXRGJDdm14NUtmb1kxcFFCSFpJcWhCUkR6NnliWGF6Y19qT3VtLV8xQ2U3a3FiR3BDc0JSZDhWMWVqZGlYb0RWYXBsT2FMeUlXUWZ2TGhkR3VEbEFrWU1Ydm1BaDFSWU1nOVhKSU0xdDFlQ0VOcTFzdkVGZG01YnM0Q3RSMGkzaTBKMldEWWk?oc=5",
+      "source": "华人头条",
+      "company": "泸州老窖",
+      "code": "000568.SZ",
+      "pubDate": "2026-12-26T17:01:00.000Z",
+      "pubRaw": "Sat, 26 Dec 2026 17:01:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.407
     },
     {
       "title": "东方甄选入局白酒赛道，推出三款自营白酒，泸州老窖联名款会员价约162元/瓶",
@@ -3760,7 +3809,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.407
+      "heat": 0.391
     },
     {
       "title": "贵州茅台大手笔分红将发放，沪市中期分红已派发超6380亿",
@@ -3777,7 +3826,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.396
+      "heat": 0.391
     },
     {
       "title": "贵州茅台捐赠1000万元支援甘肃会宁抗震救灾工作",
@@ -3792,7 +3841,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.396
+      "heat": 0.391
     },
     {
       "title": "5C超充是什么？理想汽车上线专属车位告诉你答案",
@@ -3807,7 +3856,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.395
+      "heat": 0.38
     },
     {
       "title": "群星闪耀唱响“长江首城” 五粮液三度携手央视共奏和美乐章",
@@ -3822,7 +3871,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.39
+      "heat": 0.375
     },
     {
       "title": "黄峥拟减持拼多多 套现5.6亿元(含视频)",
@@ -3840,7 +3889,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.379
+      "heat": 0.374
     },
     {
       "title": "拼多多创始人黄峥关联主体拟出售380万股 对应市值约5.8亿元",
@@ -3855,7 +3904,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.373
+      "heat": 0.369
     },
     {
       "title": "$泸州老窖(SZ000568)$ 免税店1573卖738，还可以95折，路过别忘了撸哦！",
@@ -3870,22 +3919,24 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.372
+      "heat": 0.359
     },
     {
-      "title": "泸州老窖MSCI评级升至AAA；嘉士伯与帝亚吉欧战略合作丨酒业早参",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3g4V2UzWDJLUVRnSTQyelVaUWhtOGo0emZGUjVCOHRSNEZxMWxyekNKMkw4Wjl5UUdMWlg5SDlSMDh2TTdzbjJ5Q0c0cUJBS0ZZaXJXak00dDVkU3FIWDlaSkxOd2hmaUlCMnNyRjNBdjhHUTctdnRPVWx4Vm1DdzNxNTVBb21hZm9nXw?oc=5",
-      "source": "21财经",
-      "company": "泸州老窖",
-      "code": "000568.SZ",
-      "pubDate": "2026-12-14T00:15:00.000Z",
-      "pubRaw": "Mon, 14 Dec 2026 00:15:00 GMT",
+      "title": "黄峥计划减持拼多多",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZLW5BeTl4cXdTeHlTazJQdk1BQ3BMVGtGaHpBMloyTXppeHA4Ykh1dEVtbXdjY2JUaGRBMUJvS2dXQVJZRV9MbzZ6WWQtZTcxZFVWaFhORi1lTXk0?oc=5",
+      "source": "证券时报",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-13T10:57:54.000Z",
+      "pubRaw": "Sun, 13 Dec 2026 10:57:54 GMT",
       "category": "其他",
-      "alert": null,
-      "alertWords": [],
+      "alert": "neg",
+      "alertWords": [
+        "减持"
+      ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.367
+      "heat": 0.352
     },
     {
       "title": "【图】马赫VLA 2.0上线！理想汽车OTA 8.6、OTA 9.1.1开启推送",
@@ -3900,7 +3951,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.356
+      "heat": 0.344
     },
     {
       "title": "2027年贵州茅台酒全国渠道商会议马上开始今年主题：以消费者为中心，全面推动渠道转型，服务跃升",
@@ -3915,67 +3966,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.349
-    },
-    {
-      "title": "华西证券控股股东泸州老窖拟协议转让4.90%股份",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWWZIdkRSeDNXbkpJT2hLZVRJSkRRNjdWMmFSSUVTXzBmbWM0bEpvMXVzRU9tLUNVWWJhTU1KNHhaYzhCQmJWRUdHVTVGbmVyeFItVW5ueXBPaXRyZVdPU2hnaEJfNHc1TEx6S0hsODRBLWlHbVpTRFVkTEpOTWxXQTlidUhYNkR3Y0hMWQ?oc=5",
-      "source": "搜狐网",
-      "company": "泸州老窖",
-      "code": "000568.SZ",
-      "pubDate": "2026-12-25T11:29:00.000Z",
-      "pubRaw": "Fri, 25 Dec 2026 11:29:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.342
-    },
-    {
-      "title": "$泸州老窖(SZ000568)$",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yNmNaVUVBY29RWkJIZkZiaDlKdWhNM051c0YzZkNDb3M3V1pfNVR0WWdfajNnVWNseVNocGxqR2NPa1B0MEtrUTAtMUUydWdGREk5R1Fn?oc=5",
-      "source": "雪球",
-      "company": "泸州老窖",
-      "code": "000568.SZ",
-      "pubDate": "2026-12-25T11:19:00.000Z",
-      "pubRaw": "Fri, 25 Dec 2026 11:19:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.342
-    },
-    {
-      "title": "技术普惠如何接住老年人？拼多多重估平台服务",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HWmw2LVE4b3JmcDR1S2VLTjd1NXFYd2YwdEVIRC15RlRPS3JYNmNoVVd0SlR4clRaR01oWFBSWTlnOG8wODRQbmxLTzA?oc=5",
-      "source": "极客公园",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-25T09:38:15.000Z",
-      "pubRaw": "Fri, 25 Dec 2026 09:38:15 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
       "heat": 0.338
-    },
-    {
-      "title": "别再以为低度酒就是兑水！泸州老窖藏着硬核技术",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcUwyeTg5TUN5UEZfTzZ4Yk85MnU5M3BJUXlhTGlmd0FFMVBNdkREV0VIaDhYNE9nSEo2LUpMT1FVdDZfaFUyVFlmTEJzbXl1UDRidDJ5c3pLMHB2Q1lpNFZnUEliamFiU3RmcXAzR3JWd3VtMjVhYzFVRjJFVmhGbkwzRFB5WWda?oc=5",
-      "source": "搜狐网",
-      "company": "泸州老窖",
-      "code": "000568.SZ",
-      "pubDate": "2026-12-25T08:40:26.000Z",
-      "pubRaw": "Fri, 25 Dec 2026 08:40:26 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.336
     },
     {
       "title": "隐身多年再现减持动向？黄峥关联主体拟出售约5.6亿元拼多多股份",
@@ -3992,22 +3983,37 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.335
+      "heat": 0.332
     },
     {
-      "title": "逆势加码人工客服：拼多多把适老化做成有温度的服务",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQb1hQME9BYlJVRnhCdmtEbDlWdGpWdnJ6N0V6WjlOWE53UXRYVlJJRVpJSkt1N281UlNGZG1nY3RfMTMxVkZBQ3czME1TamVtWEZLcm1R?oc=5",
-      "source": "经济观察网",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-25T07:57:00.000Z",
-      "pubRaw": "Fri, 25 Dec 2026 07:57:00 GMT",
+      "title": "华西证券控股股东泸州老窖拟协议转让4.90%股份",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWWZIdkRSeDNXbkpJT2hLZVRJSkRRNjdWMmFSSUVTXzBmbWM0bEpvMXVzRU9tLUNVWWJhTU1KNHhaYzhCQmJWRUdHVTVGbmVyeFItVW5ueXBPaXRyZVdPU2hnaEJfNHc1TEx6S0hsODRBLWlHbVpTRFVkTEpOTWxXQTlidUhYNkR3Y0hMWQ?oc=5",
+      "source": "搜狐网",
+      "company": "泸州老窖",
+      "code": "000568.SZ",
+      "pubDate": "2026-12-25T11:29:00.000Z",
+      "pubRaw": "Fri, 25 Dec 2026 11:29:00 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.334
+      "heat": 0.331
+    },
+    {
+      "title": "$泸州老窖(SZ000568)$",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yNmNaVUVBY29RWkJIZkZiaDlKdWhNM051c0YzZkNDb3M3V1pfNVR0WWdfajNnVWNseVNocGxqR2NPa1B0MEtrUTAtMUUydWdGREk5R1Fn?oc=5",
+      "source": "雪球",
+      "company": "泸州老窖",
+      "code": "000568.SZ",
+      "pubDate": "2026-12-25T11:19:00.000Z",
+      "pubRaw": "Fri, 25 Dec 2026 11:19:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.331
     },
     {
       "title": "贵州茅台中期分红超320亿元创三年新高，每10股派发现金红利256元",
@@ -4024,7 +4030,52 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.334
+      "heat": 0.331
+    },
+    {
+      "title": "技术普惠如何接住老年人？拼多多重估平台服务",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HWmw2LVE4b3JmcDR1S2VLTjd1NXFYd2YwdEVIRC15RlRPS3JYNmNoVVd0SlR4clRaR01oWFBSWTlnOG8wODRQbmxLTzA?oc=5",
+      "source": "极客公园",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-25T09:38:15.000Z",
+      "pubRaw": "Fri, 25 Dec 2026 09:38:15 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.327
+    },
+    {
+      "title": "别再以为低度酒就是兑水！泸州老窖藏着硬核技术",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcUwyeTg5TUN5UEZfTzZ4Yk85MnU5M3BJUXlhTGlmd0FFMVBNdkREV0VIaDhYNE9nSEo2LUpMT1FVdDZfaFUyVFlmTEJzbXl1UDRidDJ5c3pLMHB2Q1lpNFZnUEliamFiU3RmcXAzR3JWd3VtMjVhYzFVRjJFVmhGbkwzRFB5WWda?oc=5",
+      "source": "搜狐网",
+      "company": "泸州老窖",
+      "code": "000568.SZ",
+      "pubDate": "2026-12-25T08:40:26.000Z",
+      "pubRaw": "Fri, 25 Dec 2026 08:40:26 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.325
+    },
+    {
+      "title": "逆势加码人工客服：拼多多把适老化做成有温度的服务",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQb1hQME9BYlJVRnhCdmtEbDlWdGpWdnJ6N0V6WjlOWE53UXRYVlJJRVpJSkt1N281UlNGZG1nY3RfMTMxVkZBQ3czME1TamVtWEZLcm1R?oc=5",
+      "source": "经济观察网",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-25T07:57:00.000Z",
+      "pubRaw": "Fri, 25 Dec 2026 07:57:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.324
     },
     {
       "title": "理想汽车宣布超充5C专属车位近期上线，首批覆盖11座城市100座场站",
@@ -4039,7 +4090,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.332
+      "heat": 0.322
     },
     {
       "title": "行业观察｜穿越周期，五粮液的攻与守",
@@ -4054,7 +4105,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.331
+      "heat": 0.32
     },
     {
       "title": "聚首宜宾共谋出海：五粮液以长期主义视角深耕海外市场",
@@ -4069,7 +4120,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.329
+      "heat": 0.319
     },
     {
       "title": "元旦春节送礼！泸州老窖参生源N5人参酒双瓶199元",
@@ -4084,37 +4135,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.329
-    },
-    {
-      "title": "理想汽车广告片被指抄袭沃尔沃 公关部一总监孙敏杰居然承认借鉴",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oWk9kOURvNHFyLWlrcWZKSXVfNmw0ZDlvUEowWm1teGhSTXA2NjVZa0lZOXZkaFJDN01FdUFld2NBZDZpZk03al9Ob2EwM19McDgwX25hTE1fMUo2Unc?oc=5",
-      "source": "汽车之家",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-25T04:43:11.000Z",
-      "pubRaw": "Fri, 25 Dec 2026 04:43:11 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.328
-    },
-    {
-      "title": "持续出海！理想汽车正式登陆科威特和黎巴嫩。",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiR2hHLVFSUWF2M1pXYzJ3c0VYWExFVFVPcENLdmFDUVJpY2FocXVaUkFEOUtrLXg1WFNRd01oR1l3Zkw2WDkzTmMzZXMtTVB2Z3VMZ1B4Zzc?oc=5",
-      "source": "国际充换电网",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-25T02:50:14.000Z",
-      "pubRaw": "Fri, 25 Dec 2026 02:50:14 GMT",
-      "category": "行业",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.324
+      "heat": 0.319
     },
     {
       "title": "每股25.60元，总额320.02亿元！贵州茅台中期分红创三年新高",
@@ -4131,22 +4152,22 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.322
+      "heat": 0.318
     },
     {
-      "title": "贵州茅台刷新阶段高点！股价站稳1500元！估值修复进行时：机构目标价上探2000元",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UTVpNR3JLMmVwME82TGhoZlR0a2VxVE5DVUFrUDdRQTRIc1VTVnNpUmswQ3ZHbDBNTnlFQnBPZGljVXZEcVVWQ21SdTJYR19uX3hsamlUVDdfTnZWTzhKcmtLRUVmdw?oc=5",
-      "source": "东方财富",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-11T09:52:41.000Z",
-      "pubRaw": "Fri, 11 Dec 2026 09:52:41 GMT",
-      "category": "股价",
+      "title": "理想汽车广告片被指抄袭沃尔沃 公关部一总监孙敏杰居然承认借鉴",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oWk9kOURvNHFyLWlrcWZKSXVfNmw0ZDlvUEowWm1teGhSTXA2NjVZa0lZOXZkaFJDN01FdUFld2NBZDZpZk03al9Ob2EwM19McDgwX25hTE1fMUo2Unc?oc=5",
+      "source": "汽车之家",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-25T04:43:11.000Z",
+      "pubRaw": "Fri, 25 Dec 2026 04:43:11 GMT",
+      "category": "其他",
       "alert": null,
       "alertWords": [],
-      "sourceWeight": 3,
+      "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.32
+      "heat": 0.317
     },
     {
       "title": "五粮液会员店App于12月10日正式首发；中国酒类流通协会调研四特酒丨酒业早参",
@@ -4161,22 +4182,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.319
-    },
-    {
-      "title": "拼多多成回款最快平台，电商进入“拼商家服务”的新阶段",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4WUVic1RiZGJ3MV9JX0YxV1ZXTERfSU1UWFh1NVRIRTktenp0cklUZ1AyWXRGR2dxYkpNLTF5d1lYNlhEUGxjS1NmWDlBMnVqc1IyUVhjZmNxNU5mNkFlTmRjWnI4Zw?oc=5",
-      "source": "东方财富",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-11T07:41:04.000Z",
-      "pubRaw": "Fri, 11 Dec 2026 07:41:04 GMT",
-      "category": "行业",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.319
+      "heat": 0.316
     },
     {
       "title": "五粮液也有了自己的“i茅台” 时隔半年股价创新高",
@@ -4191,37 +4197,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 2,
-      "heat": 0.319
+      "heat": 0.316
     },
     {
-      "title": "腾讯控股获南向资金净买入3.94亿港元",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zNEtlelBCcjVjY0lROHFqa0RscWxQamFzQjRVbjlFbGU2UEFERG5RTFV4bmUxTlFXNzRrMU1TTkRkSWI5RXp4VjAzcGU0dDdvOC0telBNMHVFUnM?oc=5",
-      "source": "36Kr",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-25T00:07:20.000Z",
-      "pubRaw": "Fri, 25 Dec 2026 00:07:20 GMT",
-      "category": "股价",
+      "title": "拼多多成回款最快平台，电商进入“拼商家服务”的新阶段",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4WUVic1RiZGJ3MV9JX0YxV1ZXTERfSU1UWFh1NVRIRTktenp0cklUZ1AyWXRGR2dxYkpNLTF5d1lYNlhEUGxjS1NmWDlBMnVqc1IyUVhjZmNxNU5mNkFlTmRjWnI4Zw?oc=5",
+      "source": "东方财富",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-11T07:41:04.000Z",
+      "pubRaw": "Fri, 11 Dec 2026 07:41:04 GMT",
+      "category": "行业",
       "alert": null,
       "alertWords": [],
-      "sourceWeight": 1,
+      "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.318
-    },
-    {
-      "title": "贵州茅台 以品质立根基 以文化链世界",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHZHMVhtc0k4YzBjTkJvQnhmS0Vmb0VLOU93Y0tKNU9rSTkyU3ZrRVF5aThRZ2kxajMzXzBsVnlMUXNNM00zSGhHQng5Qzd3QkVpY243U3dDU0tLNFRGcFhheUJza2JFdV8xbG1CVEdlN055eWVVSGN6VmtObnRVcDZINA?oc=5",
-      "source": "人民日报",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-24T23:55:23.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 23:55:23 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.318
+      "heat": 0.315
     },
     {
       "title": "刘珺辞职，李炯接任拼多多财务副总裁",
@@ -4236,7 +4227,82 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.318
+      "heat": 0.315
+    },
+    {
+      "title": "持续出海！理想汽车正式登陆科威特和黎巴嫩。",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiR2hHLVFSUWF2M1pXYzJ3c0VYWExFVFVPcENLdmFDUVJpY2FocXVaUkFEOUtrLXg1WFNRd01oR1l3Zkw2WDkzTmMzZXMtTVB2Z3VMZ1B4Zzc?oc=5",
+      "source": "国际充换电网",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-25T02:50:14.000Z",
+      "pubRaw": "Fri, 25 Dec 2026 02:50:14 GMT",
+      "category": "行业",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.314
+    },
+    {
+      "title": "南向资金净卖逾76亿港元 净买入腾讯控股逾5亿港元",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2SlBXOTFfdWFVaEl1cXAxOXJmOFpOSXVEZEJ2SE1uQ3ZBbWV1ZlI2SU1nbVpiaWFkdEVjc2RMVnVrN3plOFhHTzVKeVd5MEVNNFphMHloZG5abGxTR3ppY3hJbjRBdw?oc=5",
+      "source": "东方财富",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-12-11T00:40:39.000Z",
+      "pubRaw": "Fri, 11 Dec 2026 00:40:39 GMT",
+      "category": "股价",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.311
+    },
+    {
+      "title": "腾讯控股获南向资金净买入3.94亿港元",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zNEtlelBCcjVjY0lROHFqa0RscWxQamFzQjRVbjlFbGU2UEFERG5RTFV4bmUxTlFXNzRrMU1TTkRkSWI5RXp4VjAzcGU0dDdvOC0telBNMHVFUnM?oc=5",
+      "source": "36Kr",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-12-25T00:07:20.000Z",
+      "pubRaw": "Fri, 25 Dec 2026 00:07:20 GMT",
+      "category": "股价",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.309
+    },
+    {
+      "title": "贵州茅台 以品质立根基 以文化链世界",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHZHMVhtc0k4YzBjTkJvQnhmS0Vmb0VLOU93Y0tKNU9rSTkyU3ZrRVF5aThRZ2kxajMzXzBsVnlMUXNNM00zSGhHQng5Qzd3QkVpY243U3dDU0tLNFRGcFhheUJza2JFdV8xbG1CVEdlN055eWVVSGN6VmtObnRVcDZINA?oc=5",
+      "source": "人民日报",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-24T23:55:23.000Z",
+      "pubRaw": "Thu, 24 Dec 2026 23:55:23 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.308
+    },
+    {
+      "title": "拼多多上线“老年人来电优先转人工”， 让适老便利一键可及",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXF4QjlwZmYyTlkxTXl4U3BpaWE3MTB1U2lXVzZYTzRwM0pIZDZXMTIwX0l0WjR6SDJpNFpRQmtCVVN5S0U5YXJDVjJ1QXZpS0hxdzZoMWxjWXZXcUUwX0NMNk1ZQXRaZmdEcHFfMWNqZ3FRVGlZV3Q1Qk9xYnhqUERB?oc=5",
+      "source": "天津日报",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-24T22:09:55.000Z",
+      "pubRaw": "Thu, 24 Dec 2026 22:09:55 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.305
     },
     {
       "title": "五粮液会员店APP正式首发上线",
@@ -4251,7 +4317,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.304
+      "heat": 0.301
     },
     {
       "title": "五粮液抄i茅台作业？自营App悄然上线，820元的普五已被抢光、买满2万元还送演唱会门票",
@@ -4266,7 +4332,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.304
+      "heat": 0.301
     },
     {
       "title": "五粮液会员店APP今日上线",
@@ -4281,7 +4347,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.304
+      "heat": 0.301
     },
     {
       "title": "2027年，五粮液要这么干",
@@ -4296,52 +4362,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.302
+      "heat": 0.293
     },
     {
-      "title": "泡泡玛特上春晚，臭棋还是神之一手？",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SRWo3QjR3bXRPZnAzX3VSMndobjE0S1A2NW5JMFpkYk4yc2xvRzZ5WU5nTWNheHFpaFlYMzNwcmR3ZUZGRnY0Sk53czE2WGxkZzg0?oc=5",
-      "source": "创业邦",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-12-24T11:28:31.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 11:28:31 GMT",
+      "title": "理想汽车详解门把手设计逻辑：紧急与应急场景如何区分",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SMlR5UHdaVFZuaFQ0TTh5WWM4Q0ktaWl1VnI3eW5vVkVzSUxsSWVRMHlqeExMckdOakpYWTY5MV9jQllPem9XUUNZd1Z2a3BqMVFjbkVBSklMTmU0Smc?oc=5",
+      "source": "汽车之家",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-24T12:03:16.000Z",
+      "pubRaw": "Thu, 24 Dec 2026 12:03:16 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.296
-    },
-    {
-      "title": "中国消费品牌借纽约圣诞消费季加速出海，瑞幸、喜茶、泡泡玛特等争夺美国节日购物预算",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ROTUtNzB3VlhYVXgyNUFlbVpxUXBtbkVyQW1iOXIweHhUbnpwYUdZcDlGQ1ZEVHF2Yk9iT2tZdEFSQmlJWWVLaGw1TF9mVzhiYk9FTA?oc=5",
-      "source": "虎嗅网",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-12-24T11:05:44.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 11:05:44 GMT",
-      "category": "关键变量",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.295
-    },
-    {
-      "title": "理想汽车回应自研电池相关问题",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PdEhUMWVDOEpIeWFZa3RsSEI2UTNIeFV3NmRTUmg3Q3VzSnk5MGJIZ3BFNmpJN2RCRjdFWWlhZEJJYkhNZWtLbjdpLXRMTmtiTklSeWYzaWpzUEpWVHc?oc=5",
-      "source": "汽车之家",
-      "company": "理想汽车",
-      "code": "02015.HK",
-      "pubDate": "2026-12-24T10:16:04.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 10:16:04 GMT",
-      "category": "公告",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.294
+      "heat": 0.288
     },
     {
       "title": "主动ETF最新持仓：贵州茅台、潍柴动力获大幅增持",
@@ -4358,22 +4394,67 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.291
+      "heat": 0.288
     },
     {
-      "title": "从买东西到找客服 拼多多想让老人少走“弯弯绕绕”",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBN25ZYVlxOG9vZEdpdGFzSG1RVk5kemNSMXB3aDQ1aVpxV3FYMnFXTFZQZDdqd0lsd1N0VkV5amcyYXlQRzhpeUk3eFYxMHFiYTJheWdB?oc=5",
-      "source": "亿邦动力网",
+      "title": "拼多多最新惠商服务落地，千万商家资金回笼速度大幅提升，店铺提现额度不设限",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm9wQ1dQOElDb3BtV2hJYU9PX1lvUVBkdURqUDBpeUZMbDNMTWpyeU5oNXRHRFZDQlBTeVh5ZmE3NF9zZndybm13WkQ5QTNMcWRCNXREV3IxWjJJT3dmcTNnbnpTUjlFOHNrLUJfcjU3ekRTajRycE1HNDl5Zkl1Q3ktQVE?oc=5",
+      "source": "新华网",
       "company": "拼多多",
       "code": "PDD",
-      "pubDate": "2026-12-24T08:08:26.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 08:08:26 GMT",
+      "pubDate": "2026-12-09T08:00:00.000Z",
+      "pubRaw": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.288
+    },
+    {
+      "title": "泡泡玛特上春晚，臭棋还是神之一手？",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SRWo3QjR3bXRPZnAzX3VSMndobjE0S1A2NW5JMFpkYk4yc2xvRzZ5WU5nTWNheHFpaFlYMzNwcmR3ZUZGRnY0Sk53czE2WGxkZzg0?oc=5",
+      "source": "创业邦",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-24T11:28:31.000Z",
+      "pubRaw": "Thu, 24 Dec 2026 11:28:31 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.29
+      "heat": 0.287
+    },
+    {
+      "title": "中国消费品牌借纽约圣诞消费季加速出海，瑞幸、喜茶、泡泡玛特等争夺美国节日购物预算",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ROTUtNzB3VlhYVXgyNUFlbVpxUXBtbkVyQW1iOXIweHhUbnpwYUdZcDlGQ1ZEVHF2Yk9iT2tZdEFSQmlJWWVLaGw1TF9mVzhiYk9FTA?oc=5",
+      "source": "虎嗅网",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-24T11:05:44.000Z",
+      "pubRaw": "Thu, 24 Dec 2026 11:05:44 GMT",
+      "category": "关键变量",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.287
+    },
+    {
+      "title": "【网通社快报】理想汽车本周在科威特推出L系列车型，上周在黎巴嫩完成上市",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PYWtQVm1zak52UjZicUhtYkRmRUJZNXA2Mm4tZkljMDZBVEpJUUlWbTJkdkV3M3BhRDV0QnQ5UFloNzB3cFI3Szl4T3I?oc=5",
+      "source": "凤凰网汽车",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-24T10:40:06.000Z",
+      "pubRaw": "Thu, 24 Dec 2026 10:40:06 GMT",
+      "category": "产品",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.286
     },
     {
       "title": "七年混改落幕：泸州老窖集团1元出清精酿公司股权，后者资不抵债",
@@ -4388,37 +4469,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.287
-    },
-    {
-      "title": "泸州老窖：12月23日融券卖出4.67万股，融资融券余额20.25亿元",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51YUJFM3V3azBBQ0dhZURFOF9mSFptbV9kNFdQaTJRWGJ2eV9ZaGg1OVhzZWhDbDVOdzZSeUNEZEdLZ1ZndEdjNklSSzUtcHhXa0E?oc=5",
-      "source": "搜狐网",
-      "company": "泸州老窖",
-      "code": "000568.SZ",
-      "pubDate": "2026-12-24T05:32:16.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 05:32:16 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.286
-    },
-    {
-      "title": "拼多多客服热线适老化升级首日：误买饲料、苦等配件，一通电话就解决 - News.QQ.com",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UdGpFcTF2c2NSRXdheDFUQzJsQ05MMVFRX213UURaU2J1MmwxLXAzUFlKWmN1YU5BbzJ2MDVDRVZXaDBodlBNOS1mSWFZa0U2d3Y4ZC1B?oc=5",
-      "source": "Google",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-24T05:31:48.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 05:31:48 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.286
+      "heat": 0.28
     },
     {
       "title": "以当代艺术诠释中国年礼，泸州老窖国窖1573金玉满堂礼盒首发",
@@ -4433,7 +4484,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.284
+      "heat": 0.276
     },
     {
       "title": "三十而“新”：五粮液12·18的年轻化答卷",
@@ -4448,7 +4499,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.284
+      "heat": 0.276
     },
     {
       "title": "腾讯控股(00700)出现大手买入2.25万股，成交价$358.4，涉资806.4万 - AASTOCKS.com",
@@ -4463,7 +4514,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.284
+      "heat": 0.276
     },
     {
       "title": "腾讯控股(00700)出现大手卖出1.49万股，成交价$358.4，涉资534.016万 - AASTOCKS.com",
@@ -4478,7 +4529,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.284
+      "heat": 0.276
     },
     {
       "title": "腾讯控股(00700)出现大手买入2.12万股，成交价$357.8，涉资758.536万 - AASTOCKS.com",
@@ -4493,7 +4544,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.283
+      "heat": 0.276
     },
     {
       "title": "取意“四羊方尊”，五粮液羊年生肖酒限量首发",
@@ -4508,7 +4559,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.283
+      "heat": 0.276
     },
     {
       "title": "腾讯控股(00700)出现大手买入1.9万股，成交价$357.8，涉资679.82万 - AASTOCKS.com",
@@ -4523,52 +4574,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.283
+      "heat": 0.276
     },
     {
-      "title": "三十载同行，向“共”而生：五粮液以渠道进化论定义厂商关系下一个十年",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdDZqOUhmVy1GRzUya3AtbTB4WU5QU1FCMUdzTTUtNXZsak9WMXRTbXVUVldLZ0paTjZaN1diMTBYbnNXQ3JnS0lSb3pxMUh1b1U0ZnhLQnY2SmtoaG95ZURWNWJoS0JsV2twLTQ1NnN0T0l3bVVHM3VHQ0lYdEN1V2tOc0MzY3NU?oc=5",
-      "source": "搜狐网",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-24T03:26:56.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 03:26:56 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.283
-    },
-    {
-      "title": "腾讯控股(00700)出现大手买入4.7万股，成交价$357.2，涉资1.679千万 - AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdGNmOG5RcldTWmhqekM2d2NIeV9CNHFRUVZmUF9TckgtOUd4OXdGd05sVnRzSkVzVHlQaVIxM3pySU1ERVVHc180U1pvdnFnMHFUZTdqWHdVaElQVE1tQVpPR01wTW1MMzVraGc5SmVHR3Z5SlhOQzk0Sk1mR3BmUm14SnpoQQ?oc=5",
+      "title": "腾讯控股(00700)出现大手买入3.25万股，成交价$357.2，涉资1.161千万 - AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZFAxaTZ0d2UxTktjXzJYUGh1WmlhdnJONzJxWk92V3BNcWdibERhZWM0QkRNYnVkNkdVVFk0MFpWOXZIZloxODlieTl0Z0lfTGp2SzhweUVlWXVhby0tU3k0bWZSR21YbUljaVJZN3VFaV9icnZ0UFJiZUxGZzdmWTBydF9ZQQ?oc=5",
       "source": "Google",
       "company": "腾讯控股",
       "code": "00700.HK",
-      "pubDate": "2026-12-24T03:25:00.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 03:25:00 GMT",
+      "pubDate": "2026-12-24T03:43:00.000Z",
+      "pubRaw": "Thu, 24 Dec 2026 03:43:00 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.283
-    },
-    {
-      "title": "拼多多上线“老年人来电优先转人工”，让适老便利一键可及",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIM1BicjQ3bnhaN0RXZ3Q5WXI5eXVwdDdwQ0hJOC0tQl9VXzdiUTUtVG9mX1ViTS1rSUJmTDlQQkxSX0hhcWVYZndWNER0dnNxUUE2dlM0OTFqMDA0UjdYbzUyb3p3ZkNYOEFfdQ?oc=5",
-      "source": "上海新闻",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-24T02:20:00.000Z",
-      "pubRaw": "Thu, 24 Dec 2026 02:20:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.281
+      "heat": 0.276
     },
     {
       "title": "高端白酒次席之争升温：五粮液、汾酒看什么",
@@ -4583,7 +4604,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.279
+      "heat": 0.276
     },
     {
       "title": "腾讯控股获南向资金连续3天净买入",
@@ -4598,22 +4619,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.278
-    },
-    {
-      "title": "拼多多升级“自动收货提现”服务，商家回款时效再提速，成电商行业回款最快平台",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9IMDF6Ukg1UjkyVWtGMzZyaXI1eU53bWtHc1VTWkRabEVQLVZpWDlHMHFpU2VPdTVqaHk5Vi1jU1dTdGxfTDZjdw?oc=5",
-      "source": "财联社",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-08T08:00:00.000Z",
-      "pubRaw": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "category": "行业",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.278
+      "heat": 0.276
     },
     {
       "title": "拼多多最新惠商服务落地，千万商家资金回笼速度大幅提升",
@@ -4628,7 +4634,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.278
+      "heat": 0.276
     },
     {
       "title": "拼多多升级“自动收货提现”服务，商家回款提速20%",
@@ -4643,7 +4649,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.278
+      "heat": 0.276
     },
     {
       "title": "五粮液请王一博，泸州老窖找赵露思，舍得签马东：低度酒靠明星能卖动吗 - ThePaper.cn",
@@ -4658,7 +4664,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.277
+      "heat": 0.27
     },
     {
       "title": "打破芯片与算法的鸿沟，理想汽车用数学定律给出端侧智能新解法",
@@ -4673,7 +4679,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.273
+      "heat": 0.266
     },
     {
       "title": "五粮液拟公开招聘833名员工，覆盖27个岗位；汾酒2026营销工作会明确未来两大重点丨酒业早参",
@@ -4681,14 +4687,14 @@
       "source": "21财经",
       "company": "五粮液",
       "code": "000858.SZ",
-      "pubDate": "2026-12-07T01:44:30.000Z",
-      "pubRaw": "Mon, 07 Dec 2026 01:44:30 GMT",
+      "pubDate": "2026-12-07T08:00:00.000Z",
+      "pubRaw": "Mon, 07 Dec 2026 08:00:00 GMT",
       "category": "其他",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.264
+      "heat": 0.265
     },
     {
       "title": "哈尔滨太阳岛雪博会首次携手泡泡玛特 潮流IP将“化身”大型雪雕",
@@ -4703,7 +4709,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.262
+      "heat": 0.256
     },
     {
       "title": "Prosus股价今日上涨，腾讯控股AI芯片消息成催化剂 提供者 Investing.com - 英为财情 Investing.com",
@@ -4718,7 +4724,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.257
+      "heat": 0.251
+    },
+    {
+      "title": "理想汽车五项销量第一，理想MEGA和理想i6都上榜",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53N3l4QkpIMlVFcU4tQTJJc0FrbzJsQ3RNR0VLZUxUSXJKTnhiWGFhenczd29DTjVFN1J5cDk0NllSa1dFdEdIN09PR09MbkNRQ3dRM1JabnUzbWVtRGc?oc=5",
+      "source": "汽车之家",
+      "company": "理想汽车",
+      "code": "02015.HK",
+      "pubDate": "2026-12-23T06:50:30.000Z",
+      "pubRaw": "Wed, 23 Dec 2026 06:50:30 GMT",
+      "category": "关键变量",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.248
     },
     {
       "title": "腾讯控股(00700)出现大手卖出2.04万股，成交价$359.8，涉资733.992万 - AASTOCKS.com",
@@ -4733,7 +4754,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.254
+      "heat": 0.248
     },
     {
       "title": "腾讯控股(00700)出现大手卖出1.74万股，成交价$359.8，涉资626.052万 - AASTOCKS.com",
@@ -4748,52 +4769,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.254
-    },
-    {
-      "title": "腾讯控股(00700)出现大手买入4.94万股，成交价$360.0，涉资1.778千万 - AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWEVDYmthUUxKd3J2RmhWNXg2RzF3ODBYT2dOaXphcmt4WHlQbGF4UEFpalFrMXRZYnI5ZVZ2R1NRaFpVQW05OEVCV1ZHMXktMkRvTlFRTktXYmV3WnhWd0Y1VFlfOS1yT2lFMENESmJTZUtHbDMySTR4RzdDWVQtRVhpT3RjQzBMV1E2Wg?oc=5",
-      "source": "Google",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-23T06:28:00.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 06:28:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.254
-    },
-    {
-      "title": "腾讯控股(00700)出现大手买入1.42万股，成交价$359.8，涉资510.916万 - AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2RRZXhjVEdMczg2YnFxNDd0RG5hQzhHNjJYNmtDZ0tFaGM5Q0VvY1VablZvVTE3MWJISUZaTDVadGwyVXNPbVNtWTJNSXctU0pmeGhBN3F6M2V0WE5TbGFOX3pYX240VTZId0xUbGowcHFFRkNUamdJVnZ1XzFGaEVHdmxrbEtaQ2ZmWg?oc=5",
-      "source": "Google",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-23T06:27:00.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 06:27:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.254
-    },
-    {
-      "title": "泸州老窖：12月22日融券卖出5.25万股，融资融券余额20.5亿元",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelkyTmtJSmN2LWRCNERrb2RDb2k0YTlqYzBxNzd2NHNtM18zY1puWkN5THF5dXNmSHh0WExIdXNrSk85Nll3QzJUb190Z1lQS0xXTU5Ca19QX2JEY3pLd2w2S1hhWjJGOWZpNjJaZzlrQ0VfSEx5Qml0aUg5SDBEb2llQVdwTmk1?oc=5",
-      "source": "搜狐网",
-      "company": "泸州老窖",
-      "code": "000568.SZ",
-      "pubDate": "2026-12-23T04:48:40.000Z",
-      "pubRaw": "Wed, 23 Dec 2026 04:48:40 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.252
+      "heat": 0.248
     },
     {
       "title": "腾讯控股(00700)出现大手买入1.76万股，成交价$362.0，涉资637.12万 - AASTOCKS.com",
@@ -4808,7 +4784,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.251
+      "heat": 0.245
     },
     {
       "title": "《AI》腾讯控股(00700.HK)出现「三重底」技术图表形态 - AASTOCKS.com",
@@ -4823,7 +4799,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.25
+      "heat": 0.244
     },
     {
       "title": "腾讯控股(00700)出现大手卖出1.85万股，成交价$351.8，涉资650.83万 - AASTOCKS.com",
@@ -4838,7 +4814,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.249
+      "heat": 0.243
     },
     {
       "title": "$泸州老窖(SZ000568)$ 这款是泸州老窖三体联名款，不是国窖1573三体联名款。",
@@ -4853,7 +4829,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.235
+      "heat": 0.23
     },
     {
       "title": "腾讯控股(00700)出现大手买入3.17万股，成交价$350.6，涉资1.111千万 - AASTOCKS.com",
@@ -4868,7 +4844,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.227
+      "heat": 0.223
     },
     {
       "title": "腾讯控股(00700)出现大手买入2.2万股，成交价$347.6，涉资764.72万 - AASTOCKS.com",
@@ -4883,7 +4859,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.227
+      "heat": 0.222
     },
     {
       "title": "腾讯控股(00700)出现大手卖出2.54万股，成交价$350.8，涉资891.032万 - AASTOCKS.com",
@@ -4898,7 +4874,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.227
+      "heat": 0.222
     },
     {
       "title": "守时间之序 应市场之变——五粮液以长期主义与精细运营厚植发展根基",
@@ -4913,7 +4889,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.227
+      "heat": 0.222
     },
     {
       "title": "限量1万张！泡泡玛特，卖啥年卡？ - ThePaper.cn",
@@ -4928,7 +4904,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.226
+      "heat": 0.221
     },
     {
       "title": "腾讯控股(00700)出现大手买入1.47万股，成交价$350.6，涉资515.382万 - AASTOCKS.com",
@@ -4943,7 +4919,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.224
+      "heat": 0.219
     },
     {
       "title": "1218 五粮液经销商回家，赴一场三十年的约定",
@@ -4958,7 +4934,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.207
+      "heat": 0.203
     },
     {
       "title": "“三十年风雨兼程，三十年初心如磐 ”五粮液以长期主义绘就中国白酒国际化新图景 - ThePaper.cn",
@@ -4973,7 +4949,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.203
+      "heat": 0.199
     },
     {
       "title": "升维再进！五粮液1218大会举办，万茗堂斩获七星级运营商等多项大奖",
@@ -4988,22 +4964,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.203
-    },
-    {
-      "title": "腾讯控股荣登新浪财经“2026中国企业ESG百强”榜单",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01MVBuMDlNcWxnZHdPNDFMZG55OV9BNXEySzBrNUxuSDZSTV96LTkyU1c0YzQxR2hsY1RRZzh0UEdZSjhvaXR0bGF3bENwSmFEeWc?oc=5",
-      "source": "雪球",
-      "company": "腾讯控股",
-      "code": "00700.HK",
-      "pubDate": "2026-12-20T18:55:00.000Z",
-      "pubRaw": "Sun, 20 Dec 2026 18:55:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.197
+      "heat": 0.199
     },
     {
       "title": "腾讯控股遭南向资金净卖出13.77亿港元",
@@ -5018,7 +4979,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.196
+      "heat": 0.192
     },
     {
       "title": "作家走进泸州老窖国宝窖池，探寻百年浓香里的活态传承｜川观年度文学作品创作者大会",
@@ -5033,7 +4994,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.192
+      "heat": 0.188
+    },
+    {
+      "title": "调整深水区的“守”与“攻”：五粮液如何以确定性锚定2027市场基本盘？",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NaC1MUEJYQ1hhTExVOWo4eVAwV0tjT0FiXzRuZnZEZk1IdVNCWnh2cE1CUTVQd3FuY0w2dG9rS3pUcUxCUmUzdTY1R2tZeENFbHRVNUR3?oc=5",
+      "source": "经济观察网",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-20T08:00:00.000Z",
+      "pubRaw": "Sun, 20 Dec 2026 08:00:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.186
     },
     {
       "title": "五粮液一见倾心官宣王一博为全球代言人|29度白酒的“轻”赛道新注脚",
@@ -5048,7 +5024,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.187
+      "heat": 0.184
     },
     {
       "title": "五粮液启动“F2F同心共创三年行动”，重点推进三大改革",
@@ -5063,7 +5039,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.176
+      "heat": 0.173
     },
     {
       "title": "封面观酒｜“12·18”观察：五粮液从“新”出发，向“新”而生",
@@ -5078,37 +5054,24 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.174
+      "heat": 0.171
     },
     {
-      "title": "贵州茅台持续整合销售渠道 永辉解散与茅台合资公司",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxcllJbHdEekdmeXdvUkx2WmxRTVQwNTNCYjZRQjNqRU9KdjR3M1ZybzY1dmp4OUVnUGtqMTNQWEx2ZzQ5bGFIRzZqdFV6VTItRkN2bnlwVEh1RlhTMXNlUFduYUQ?oc=5",
-      "source": "财新",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-11-24T08:00:00.000Z",
-      "pubRaw": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "title": "泸州老窖：控股股东拟以5000万元至1亿元增持公司股份；华致酒行拟斥资近8.5亿元买计算机部件丨酒业早参",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVC11VWpuN0xOYi1NOWxqWDZnRXRaU05UencxVHlJYkJLc2NzdkdCY0FNcGZ3T29CVm9OOWxYUklUb25TTGpxVFpqQ2RxY3g3aDJsOVR1Umh4dnFSbmozUkVqY01KM09vOHhlUGE3eE5XWnFuaHV1TnhwYnhSWXBwV0JNc2p0RnFBaElOeFdjZw?oc=5",
+      "source": "21财经",
+      "company": "泸州老窖",
+      "code": "000568.SZ",
+      "pubDate": "2026-11-23T08:00:00.000Z",
+      "pubRaw": "Mon, 23 Nov 2026 08:00:00 GMT",
       "category": "其他",
-      "alert": null,
-      "alertWords": [],
+      "alert": "pos",
+      "alertWords": [
+        "增持"
+      ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.174
-    },
-    {
-      "title": "五粮液经销商大会风向变了？新帅邓敏不大谈回款供货，官宣王一博代言、押注年轻人",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yX1MzVC13TXB0c0FYX2VjM19MZHdCcXhVWFQyV05YQ1dBandRVG9VV2R2UkN1czE2dDVEVHpjM3VYcWgwQzFjRTZULWVMbzNR?oc=5",
-      "source": "凤凰网财经",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-19T02:12:41.000Z",
-      "pubRaw": "Sat, 19 Dec 2026 02:12:41 GMT",
-      "category": "关键变量",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.171
+      "heat": 0.169
     },
     {
       "title": "好评是怎么长出来的：拆解拼多多供给端这一年",
@@ -5123,7 +5086,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.17
+      "heat": 0.169
+    },
+    {
+      "title": "五粮液经销商大会风向变了？新帅邓敏不大谈回款供货，官宣王一博代言、押注年轻人",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yX1MzVC13TXB0c0FYX2VjM19MZHdCcXhVWFQyV05YQ1dBandRVG9VV2R2UkN1czE2dDVEVHpjM3VYcWgwQzFjRTZULWVMbzNR?oc=5",
+      "source": "凤凰网财经",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-19T02:12:41.000Z",
+      "pubRaw": "Sat, 19 Dec 2026 02:12:41 GMT",
+      "category": "关键变量",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.168
     },
     {
       "title": "长期主义固根基 精细运营应变局 五粮液第三十届12·18共识共建共享大会举行",
@@ -5138,7 +5116,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.164
+      "heat": 0.161
     },
     {
       "title": "连续举办六届的这项“五粮液”杯大赛 为中国酒业带来了什么？",
@@ -5149,126 +5127,6 @@
       "pubDate": "2026-12-18T12:24:00.000Z",
       "pubRaw": "Fri, 18 Dec 2026 12:24:00 GMT",
       "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.164
-    },
-    {
-      "title": "王一博成为五粮液一见倾心全球代言人",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BWFRkYW9JalFWbXdBT3lzTUN0ZTdNcW9SalBoQ0l2Zmt3RGFVNTQyX3FXYzY1SmlVNzNUSHNBWDk5WGpJMHg1RS1veERpRXdLaUF2WWpBaVVPN1pQQ1lIRWlBazZObnhWbnlMNnpHWkVmcXc1SUE?oc=5",
-      "source": "证券日报",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-18T11:21:00.000Z",
-      "pubRaw": "Fri, 18 Dec 2026 11:21:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.163
-    },
-    {
-      "title": "聚青春创未来2026“五粮液”杯中国大学生酒类创新创意大赛（决赛）圆满收官- 中国金融信息网",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GNkh6a1hVVUdqUzBwQzVadHlNTU9KeWhEYV9RUjBxb1YySDNsaWlXa1BNSDFNYmQ4ZGJXOTZmbFRxa1RRSkhCN1U1enluUVpXR2JTbkNVQzlEb2VwWnpWaG5PNVYwcWFBaFdBOEc0dlVXSTlG?oc=5",
-      "source": "中国金融信息网",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-18T10:21:00.000Z",
-      "pubRaw": "Fri, 18 Dec 2026 10:21:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.162
-    },
-    {
-      "title": "白酒年轻化版图又热闹了，五粮液一见倾心官宣王一博为全球代言人丨酒观·C视频",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yWTRxLTZRR2RYUURuRHA2VndraFBnUmpzYjN1MmtOR1BnckhGbHZJRjBOYmJJUmtTV2djcXNISVRJVTF5cWxjNHpvVXRwNDZlZXkwbU1INWJBczhEay1raW5ncw?oc=5",
-      "source": "四川新闻",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-18T09:26:27.000Z",
-      "pubRaw": "Fri, 18 Dec 2026 09:26:27 GMT",
-      "category": "行业",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.162
-    },
-    {
-      "title": "五谷循时，薪火传承——五粮液第三十届祭祀大典在宜宾举行",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lNVhJRHl5dzYzQjdieC1mVEhoOGFTQ290ZHZZSHNiXzRtLVZYZU83TmhieVY4bnpTQVNHeGU1b2RXc2s0Qkg1ZEhJNVVMUQ?oc=5",
-      "source": "川观新闻",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-18T08:12:00.000Z",
-      "pubRaw": "Fri, 18 Dec 2026 08:12:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.161
-    },
-    {
-      "title": "0米为悦而生：五粮液一见倾心官宣全球代言人背后的年轻化进阶 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53Vi1WTVVVcG5jVDlCM1V1d3dpZ09CYTRvNjZqNmptS2pEUWRqS3FGNk5DQklNNm82OFRYNHpBYndST2lBWXd2WkI3d3dMMFlEWUNmLU9fUjRZOGlRRHNnbQ?oc=5",
-      "source": "Google",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-18T08:00:00.000Z",
-      "pubRaw": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.161
-    },
-    {
-      "title": "五大电商破流量墙：淘宝搜、京东信、拼多多裂、抖音推、小红书种 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UeWhNeE9aRlRZaE03d1BGc3NCcWpicU5SVTI4Z1hDUGh1cV9aZ05qdjgtMkhqTWZtUnBDVWtLSnA0ZWszZkZ1ZzFER2JEUVd5VmgwM2thZ3BwZFl2eWdsWg?oc=5",
-      "source": "Google",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-12-18T08:00:00.000Z",
-      "pubRaw": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "category": "行业",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.161
-    },
-    {
-      "title": "泡泡玛特星星人成羊年春晚吉祥物，129元盲盒被炒到388元",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90NjYwd1FqRDVhSlA5Wk1YZ2FOSEl5VEU4bmg0aGVSb3ZSRnMyMzlfeUhhMkRSRWpDak9rRlFOb2ZrTVFnbWp2NmhxdTBBc214TFoyVjBjOERaQTRvWFlWcXdIc05aS1pY?oc=5",
-      "source": "紫牛新闻",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-12-18T08:00:00.000Z",
-      "pubRaw": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "category": "行业",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.161
-    },
-    {
-      "title": "限量10万盒！五粮液丁未羊年生肖酒在12·18大会首发",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Pa1EyNk5tcnp3elRVOXNqXzUwSTBrUU9TZWRMeXJhSlNEaW16c2pDNXowVlBjaW40eEQ5VGk2N2p5Y0JuN1BENVVGeXh2T3ZlV1JUcWVCdDJSeWVUd216XzhDMA?oc=5",
-      "source": "四川新闻",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-18T07:29:35.000Z",
-      "pubRaw": "Fri, 18 Dec 2026 07:29:35 GMT",
-      "category": "产品",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
@@ -5291,6 +5149,111 @@
       "heat": 0.161
     },
     {
+      "title": "王一博成为五粮液一见倾心全球代言人",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BWFRkYW9JalFWbXdBT3lzTUN0ZTdNcW9SalBoQ0l2Zmt3RGFVNTQyX3FXYzY1SmlVNzNUSHNBWDk5WGpJMHg1RS1veERpRXdLaUF2WWpBaVVPN1pQQ1lIRWlBazZObnhWbnlMNnpHWkVmcXc1SUE?oc=5",
+      "source": "证券日报",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-18T11:21:00.000Z",
+      "pubRaw": "Fri, 18 Dec 2026 11:21:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.16
+    },
+    {
+      "title": "聚青春创未来2026“五粮液”杯中国大学生酒类创新创意大赛（决赛）圆满收官- 中国金融信息网",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GNkh6a1hVVUdqUzBwQzVadHlNTU9KeWhEYV9RUjBxb1YySDNsaWlXa1BNSDFNYmQ4ZGJXOTZmbFRxa1RRSkhCN1U1enluUVpXR2JTbkNVQzlEb2VwWnpWaG5PNVYwcWFBaFdBOEc0dlVXSTlG?oc=5",
+      "source": "中国金融信息网",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-18T10:21:00.000Z",
+      "pubRaw": "Fri, 18 Dec 2026 10:21:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.16
+    },
+    {
+      "title": "白酒年轻化版图又热闹了，五粮液一见倾心官宣王一博为全球代言人丨酒观·C视频",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yWTRxLTZRR2RYUURuRHA2VndraFBnUmpzYjN1MmtOR1BnckhGbHZJRjBOYmJJUmtTV2djcXNISVRJVTF5cWxjNHpvVXRwNDZlZXkwbU1INWJBczhEay1raW5ncw?oc=5",
+      "source": "四川新闻",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-18T09:26:27.000Z",
+      "pubRaw": "Fri, 18 Dec 2026 09:26:27 GMT",
+      "category": "行业",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.159
+    },
+    {
+      "title": "五谷循时，薪火传承——五粮液第三十届祭祀大典在宜宾举行",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lNVhJRHl5dzYzQjdieC1mVEhoOGFTQ290ZHZZSHNiXzRtLVZYZU83TmhieVY4bnpTQVNHeGU1b2RXc2s0Qkg1ZEhJNVVMUQ?oc=5",
+      "source": "川观新闻",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-18T08:12:00.000Z",
+      "pubRaw": "Fri, 18 Dec 2026 08:12:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.159
+    },
+    {
+      "title": "五大电商破流量墙：淘宝搜、京东信、拼多多裂、抖音推、小红书种 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UeWhNeE9aRlRZaE03d1BGc3NCcWpicU5SVTI4Z1hDUGh1cV9aZ05qdjgtMkhqTWZtUnBDVWtLSnA0ZWszZkZ1ZzFER2JEUVd5VmgwM2thZ3BwZFl2eWdsWg?oc=5",
+      "source": "Google",
+      "company": "拼多多",
+      "code": "PDD",
+      "pubDate": "2026-12-18T08:00:00.000Z",
+      "pubRaw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "category": "行业",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.159
+    },
+    {
+      "title": "泡泡玛特星星人成羊年春晚吉祥物，129元盲盒被炒到388元",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90NjYwd1FqRDVhSlA5Wk1YZ2FOSEl5VEU4bmg0aGVSb3ZSRnMyMzlfeUhhMkRSRWpDak9rRlFOb2ZrTVFnbWp2NmhxdTBBc214TFoyVjBjOERaQTRvWFlWcXdIc05aS1pY?oc=5",
+      "source": "紫牛新闻",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-18T08:00:00.000Z",
+      "pubRaw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "category": "行业",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.159
+    },
+    {
+      "title": "限量10万盒！五粮液丁未羊年生肖酒在12·18大会首发",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Pa1EyNk5tcnp3elRVOXNqXzUwSTBrUU9TZWRMeXJhSlNEaW16c2pDNXowVlBjaW40eEQ5VGk2N2p5Y0JuN1BENVVGeXh2T3ZlV1JUcWVCdDJSeWVUd216XzhDMA?oc=5",
+      "source": "四川新闻",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-18T07:29:35.000Z",
+      "pubRaw": "Fri, 18 Dec 2026 07:29:35 GMT",
+      "category": "产品",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.159
+    },
+    {
       "title": "拼多多收入滞涨但利润超预期 股价拉升涨超11%",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1laURhbUt2UUJTVmYtRlBrcjBlaFVYUVdJWHdYNEVPZ1Vnak9YWHFiZ2JVd1VwMTRDWHpVdXk3bThyeXV2WHFqaWRfblpGNW1wYzZ4ZUQ2UnVmT1plb0hGU09aVDE?oc=5",
       "source": "财新",
@@ -5305,7 +5268,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.158
+      "heat": 0.157
     },
     {
       "title": "拼多多电话会：千亿扶持计划仍在投入期，持续加码商家扶持与供应链建设",
@@ -5320,7 +5283,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.154
+      "heat": 0.153
     },
     {
       "title": "拼多多大涨！Q3营收1083亿元不及预期，经营利润同比增长25%｜财报见闻",
@@ -5335,7 +5298,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.154
+      "heat": 0.153
     },
     {
       "title": "拼多多：三季度营收与去年同期持平 美股盘前涨超8%",
@@ -5350,7 +5313,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.154
+      "heat": 0.153
     },
     {
       "title": "腾讯控股港股跌6%创两年多新低 AI投入拖累利润",
@@ -5365,37 +5328,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.153
-    },
-    {
-      "title": "泡泡玛特押注的“下一个Labubu”，是一只社恐",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JTTNESkJQZ2pNYTVaU1lRQXpTWHE2a0tMSTJBWkVCSGlRbWtucEZ2Z1RsRVV3YlNMYlg1RDZrdTRzM2kwLWxVb0VKLU52dw?oc=5",
-      "source": "36Kr",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-12-17T08:15:00.000Z",
-      "pubRaw": "Thu, 17 Dec 2026 08:15:00 GMT",
-      "category": "关键变量",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.15
-    },
-    {
-      "title": "从生意与人，看五粮液的经营底盘与突围路径",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ab0JENWZucnFaSzJDYmNHQXlEaFZfdmJnRjRKOXV4MVVpVHVPRk8ycjJKZG0xR2tNb3RjYWxiXzhtckYzVmtvekNZajhHNkQx?oc=5",
-      "source": "凤凰网财经",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-17T08:00:00.000Z",
-      "pubRaw": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.15
+      "heat": 0.152
     },
     {
       "title": "【业绩会直击】腾讯控股第三季度营收2073亿 同比增长8%",
@@ -5443,6 +5376,36 @@
       "heat": 0.15
     },
     {
+      "title": "泡泡玛特押注的“下一个Labubu”，是一只社恐",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JTTNESkJQZ2pNYTVaU1lRQXpTWHE2a0tMSTJBWkVCSGlRbWtucEZ2Z1RsRVV3YlNMYlg1RDZrdTRzM2kwLWxVb0VKLU52dw?oc=5",
+      "source": "36Kr",
+      "company": "泡泡玛特",
+      "code": "09992.HK",
+      "pubDate": "2026-12-17T08:15:00.000Z",
+      "pubRaw": "Thu, 17 Dec 2026 08:15:00 GMT",
+      "category": "关键变量",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.148
+    },
+    {
+      "title": "从生意与人，看五粮液的经营底盘与突围路径",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ab0JENWZucnFaSzJDYmNHQXlEaFZfdmJnRjRKOXV4MVVpVHVPRk8ycjJKZG0xR2tNb3RjYWxiXzhtckYzVmtvekNZajhHNkQx?oc=5",
+      "source": "凤凰网财经",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-17T08:00:00.000Z",
+      "pubRaw": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.148
+    },
+    {
       "title": "快手、哔哩哔哩、大众点评、拼多多等8款应用遭点名",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIUVZ0TXNzQ05JVmY5b3JIMzRCVHBYUXpGUUtXRXJOUFktaEt2eHpoSEVDd3ZaLV9DZVNjbUdWZ2FxdF9XRUpDMmotNVlHQmUtd2ZMTENjMDMyQQ?oc=5",
       "source": "上观",
@@ -5455,7 +5418,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.146
+      "heat": 0.144
     },
     {
       "title": "不止一张ESG成绩单：泸州老窖如何用可持续能力赢得资本信任",
@@ -5470,7 +5433,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.14
+      "heat": 0.139
     },
     {
       "title": "贵州茅台 厚植责任底色 共创美好未来",
@@ -5485,7 +5448,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.139
+      "heat": 0.137
     },
     {
       "title": "张国华调研拼多多",
@@ -5500,7 +5463,22 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.138
+      "heat": 0.137
+    },
+    {
+      "title": "中建中环五粮液产业园B区智慧工厂分布式光伏项目正式开工",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SVVljNzdOd0dlOFNCbjNnMzhjUnpkSktqZ1VhR1pKVW5xdk94dVdTdFRNMHVrQ1JJLTVmc2d5aTBrdmVlWlRfU29icW1fM2RYMDRSUTljcTd2Ukk3cUE?oc=5",
+      "source": "国际太阳能光伏网",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-14T12:39:45.000Z",
+      "pubRaw": "Mon, 14 Dec 2026 12:39:45 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.124
     },
     {
       "title": "黄峥拟减持拼多多5.8亿元",
@@ -5517,7 +5495,7 @@
       ],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.118
+      "heat": 0.116
     },
     {
       "title": "爱购11.11—拼多多",
@@ -5532,7 +5510,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.118
+      "heat": 0.116
     },
     {
       "title": "泸州老窖：公司不会因短期扰动而调整战略布局",
@@ -5547,7 +5525,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.112
+      "heat": 0.111
     },
     {
       "title": "泡泡玛特20亿港元回购难挽跌势 是“价值托底”还是“被动接盘”？",
@@ -5564,7 +5542,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.112
+      "heat": 0.111
     },
     {
       "title": "“五粮液会员店”APP上线，会员体系建设再进阶",
@@ -5579,7 +5557,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.106
+      "heat": 0.105
     },
     {
       "title": "泸州老窖股份有限公司总经理林锋来校交流",
@@ -5594,7 +5572,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.105
+      "heat": 0.104
+    },
+    {
+      "title": "贵州茅台Q3盈利增速转正，单季归母净利199.51亿元，环比增长15% | 财报见闻",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wQ0RieDVwSm8yb1d3ZEl4dmRiQXNVcnpZUkZyelJxeGNZMlZuVkdTRWR2V1phM29FYlE4SUl3WFdqR2F0Xy1CbXRYLXVkNk1fc0hz?oc=5",
+      "source": "华尔街见闻",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-10-30T07:00:00.000Z",
+      "pubRaw": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "category": "业绩",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.104
     },
     {
       "title": "泸州老窖三季报：高端市场稳固，年轻化抢占先机",
@@ -5609,7 +5602,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.105
+      "heat": 0.104
     },
     {
       "title": "白酒最差一轮三季报，泸州老窖、古井贡等为何纷纷涨停？",
@@ -5624,7 +5617,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.105
+      "heat": 0.104
     },
     {
       "title": "泸州老窖前三季度实现营收146.68亿",
@@ -5640,83 +5633,6 @@
       "sourceWeight": 3,
       "sourceCount": 1,
       "heat": 0.103
-    },
-    {
-      "title": "五粮液会员店APP上线，浓香龙头切入To C数字化深水区 - huacheng.gz-cmc.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeFRoX3NjSFJ5cGI5eU1ST3htSnY4Q1I2UTVEaENObXpGbDdCZUlRSmlaemE5czBaRW1pOXd6S2JBcG9KaVFoMTgzZksyem1wT01KR29JdndxQWduMzlNV2taLUZEYk1BcldfQ0tWLWtQNUtmdFYxaXdLRUxMWWE1d3VMZ2xleFVyOUE?oc=5",
-      "source": "Google",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-10T08:28:23.000Z",
-      "pubRaw": "Thu, 10 Dec 2026 08:28:23 GMT",
-      "category": "其他",
-      "alert": "pos",
-      "alertWords": [
-        "龙头"
-      ],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.101
-    },
-    {
-      "title": "茅台进出口公司高层“大换血”",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GSld6d3pxMkV4VXBELXJySENCZ0NkY0pTSnhQT1hnQkt1ZE5yOGNzNmh0QWtnTUVucDZIOG91cUgzc3ZHaVBvbUNUQ184UGtYTzNxbFJXMUx5YzRYVVFpVW1jWQ?oc=5",
-      "source": "国际金融报",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-10T08:00:00.000Z",
-      "pubRaw": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "category": "行业",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.101
-    },
-    {
-      "title": "五粮液上线自家App，新人最高满减800元",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHZmRRX2taV0Z5bkxac3VFR1VyczlhdU1VZ2tZSXFfcWkzV0lNV3hjTl80OHhUSHc3UlV6TTZudFF2c2F5S3lremFCeUk5ZHUyMGRPUk9acFpsWUVMRjZzaXdpRQ?oc=5",
-      "source": "国际金融报",
-      "company": "五粮液",
-      "code": "000858.SZ",
-      "pubDate": "2026-12-10T08:00:00.000Z",
-      "pubRaw": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.101
-    },
-    {
-      "title": "《泸州老窖集团怎么开始做酱油了》",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zeGZRZ0NVUEZCZmhjdTR1dzNDNy1XLW1qM29VV2NEa3ZwVjZlMFJjUHpJbWliRjU0WnRIUnhxMnBZcUt1NzhIRnVXLTE?oc=5",
-      "source": "凤凰网科技",
-      "company": "泸州老窖",
-      "code": "000568.SZ",
-      "pubDate": "2026-12-10T08:00:00.000Z",
-      "pubRaw": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.101
-    },
-    {
-      "title": "泸州老窖入选中国上市公司协会2026上市公司董事会履职实践年度推荐案例",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqZ1hnZHhWbmcwVDhSUS10SG1oMmlMSzFIc2gydTVVc1NNNURyejFVQUpvQWtXTE1FdFhpM3hXc0FaelRRUmVadHM2bEdTOTQ?oc=5",
-      "source": "凤凰网",
-      "company": "泸州老窖",
-      "code": "000568.SZ",
-      "pubDate": "2026-12-10T08:00:00.000Z",
-      "pubRaw": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "category": "产品",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.101
     },
     {
       "title": "泡泡玛特三季报“暴雷”，但符合“最悲观预期”，华尔街怎么看？",
@@ -5751,6 +5667,68 @@
       "heat": 0.101
     },
     {
+      "title": "五粮液会员店APP上线，浓香龙头切入To C数字化深水区 - huacheng.gz-cmc.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeFRoX3NjSFJ5cGI5eU1ST3htSnY4Q1I2UTVEaENObXpGbDdCZUlRSmlaemE5czBaRW1pOXd6S2JBcG9KaVFoMTgzZksyem1wT01KR29JdndxQWduMzlNV2taLUZEYk1BcldfQ0tWLWtQNUtmdFYxaXdLRUxMWWE1d3VMZ2xleFVyOUE?oc=5",
+      "source": "Google",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-10T08:28:23.000Z",
+      "pubRaw": "Thu, 10 Dec 2026 08:28:23 GMT",
+      "category": "其他",
+      "alert": "pos",
+      "alertWords": [
+        "龙头"
+      ],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.1
+    },
+    {
+      "title": "茅台进出口公司高层“大换血”",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GSld6d3pxMkV4VXBELXJySENCZ0NkY0pTSnhQT1hnQkt1ZE5yOGNzNmh0QWtnTUVucDZIOG91cUgzc3ZHaVBvbUNUQ184UGtYTzNxbFJXMUx5YzRYVVFpVW1jWQ?oc=5",
+      "source": "国际金融报",
+      "company": "贵州茅台",
+      "code": "600519.SH",
+      "pubDate": "2026-12-10T08:00:00.000Z",
+      "pubRaw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "category": "行业",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.1
+    },
+    {
+      "title": "五粮液上线自家App，新人最高满减800元",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHZmRRX2taV0Z5bkxac3VFR1VyczlhdU1VZ2tZSXFfcWkzV0lNV3hjTl80OHhUSHc3UlV6TTZudFF2c2F5S3lremFCeUk5ZHUyMGRPUk9acFpsWUVMRjZzaXdpRQ?oc=5",
+      "source": "国际金融报",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-10T08:00:00.000Z",
+      "pubRaw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.1
+    },
+    {
+      "title": "《泸州老窖集团怎么开始做酱油了》",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zeGZRZ0NVUEZCZmhjdTR1dzNDNy1XLW1qM29VV2NEa3ZwVjZlMFJjUHpJbWliRjU0WnRIUnhxMnBZcUt1NzhIRnVXLTE?oc=5",
+      "source": "凤凰网科技",
+      "company": "泸州老窖",
+      "code": "000568.SZ",
+      "pubDate": "2026-12-10T08:00:00.000Z",
+      "pubRaw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.1
+    },
+    {
       "title": "五粮液三季度迎来业绩新考验：旺季过后需求压力重新显形",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iWUdSTzFkcTByclZKVWQ5OGM4VnViQkRPRGQyWnM4dDJiZnZwSEhtNm5tNlNQa25mSkFxN0FvQm5tV0JvTVVpSnRKNTh3Umt4RTRz?oc=5",
       "source": "华尔街见闻",
@@ -5763,7 +5741,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.1
+      "heat": 0.099
     },
     {
       "title": "三季度收入近乎腰斩，泡泡玛特把增长预期押给回头客",
@@ -5778,7 +5756,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.1
+      "heat": 0.099
     },
     {
       "title": "泡泡玛特Q3整体收益同比下降45%-50%，美洲最深降75%，海外市场全面承压 | 财报见闻",
@@ -5793,7 +5771,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.1
+      "heat": 0.099
     },
     {
       "title": "泡泡玛特三季报“暗淡” 段永平持股浮亏逾10%",
@@ -5808,22 +5786,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.1
-    },
-    {
-      "title": "段永平重仓泡泡玛特浮亏超18亿港元，仍表示“会再买一些”",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wUHpLYzhpTVU2c0pyXzdpdTFnTERrNnQta2M2ZEE4U1RPTzRXbUVMS3l4TW10cXQzb1NDNzdRMTJFUi1za2h1U1RqbWp4SVRwWGU0?oc=5",
-      "source": "华尔街见闻",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-10-26T07:00:00.000Z",
-      "pubRaw": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.098
+      "heat": 0.099
     },
     {
       "title": "当白酒进入存量时代，五粮液如何“穿越周期”？",
@@ -5838,7 +5801,22 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.097
+      "heat": 0.096
+    },
+    {
+      "title": "穿越周期的底气——从《白酒周期突围录》看五粮液的长期主义",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mRGp1TE8wQ2F5YU1Iam0zLTlUSDc2c2pPay05V3lPTFJZR3ZTSUpPMXA3ekx1Y3FqS1lPVjRPTExVR0I5RXVkakZaVkxObUxTNFBqdGZn?oc=5",
+      "source": "经济观察网",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-12-09T08:00:00.000Z",
+      "pubRaw": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "category": "行业",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.096
     },
     {
       "title": "泸州老窖：控股股东拟增持5000万至1亿元股份 - https://www.hkong.cn/",
@@ -5855,7 +5833,7 @@
       ],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.097
+      "heat": 0.096
     },
     {
       "title": "平价羽绒服爆火，常熟工厂在拼多多找到新打法",
@@ -5870,7 +5848,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.097
+      "heat": 0.096
     },
     {
       "title": "拼多多最新惠商服务落地：千万商家资金回笼大提速，店铺提现额度不设限",
@@ -5885,7 +5863,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.097
+      "heat": 0.096
     },
     {
       "title": "299元，泡泡玛特开始卖游戏机",
@@ -5915,7 +5893,7 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.093
+      "heat": 0.092
     },
     {
       "title": "泡泡玛特五日跌超13% ，段永平表示会再加仓",
@@ -5995,21 +5973,6 @@
       "heat": 0.083
     },
     {
-      "title": "时隔10个月，贵州茅台股价重上1500元",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaTV4TnBMY0NtM0FkYTFQQkVhU2pXZWp6SXJCU1RkS2E0NUR3cnRoRkk1TTlUblh6ZF96S3UwVTVSalluNklCVTV1SjdUZkNVSzVqVkZra1NHU0dPRElOMllnVWM4enBpZUhhVGZ0eVI1d3EzQUpSclRQZ2h1RGZndTJKb1hSQQ?oc=5",
-      "source": "大河财立方",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-12-04T02:25:18.000Z",
-      "pubRaw": "Fri, 04 Dec 2026 02:25:18 GMT",
-      "category": "股价",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.079
-    },
-    {
       "title": "三季度营收达1083亿元 拼多多“千亿扶持”与治理升级同步推进",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUE4Q0tZdndfNXhudWd3SHpDZ1o3V3FGNHVyVEZWSGxmTERtNXBLYlkwbUpBNzhFa0hDYU5oLVEteFdDLU5RbmVkTFYzV1k0NmNRckcyWkJ0MWk4QnNkdXNhTUl3YVNMUGlFcGwtcEh0c3Atc0Q1a1VZTFUtV0otXw?oc=5",
       "source": "经济参考报",
@@ -6039,7 +6002,7 @@
       ],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.076
+      "heat": 0.075
     },
     {
       "title": "腾讯控股回购23.8万股股份",
@@ -6161,7 +6124,7 @@
       "alertWords": [],
       "sourceWeight": 1,
       "sourceCount": 1,
-      "heat": 0.06
+      "heat": 0.059
     },
     {
       "title": "泸州老窖瓶储年份酒上新，以产品价值回应消费需求",
@@ -6207,21 +6170,6 @@
       "sourceWeight": 1,
       "sourceCount": 1,
       "heat": 0.054
-    },
-    {
-      "title": "泡泡玛特市值较年初缩水近20％ 王宁为何说今年比去年好？",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wVE5CNm9kLU9EQ1V4a1ZKVWxpX0lNSm9vNzE0TlBLMHVMYnl5VnR0d1ZsYThfMkR3dTNxZWZ6Ymd1VnVoNHExbnp4LUVfcHJlYkw0MllPSGlyY3hQSW1aZw?oc=5",
-      "source": "东方财富",
-      "company": "泡泡玛特",
-      "code": "09992.HK",
-      "pubDate": "2026-08-28T07:00:00.000Z",
-      "pubRaw": "Fri, 28 Aug 2026 07:00:00 GMT",
-      "category": "股价",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.052
     },
     {
       "title": "茅台发布特别提示：谨防“县城茅台直营终端”等贵州茅台酒虚假招商诈骗信息",
@@ -6440,21 +6388,6 @@
       "heat": 0.048
     },
     {
-      "title": "贵州茅台上半年净利下滑1.95% 中央汇金、证金公司退出其前十大股东",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Uc1dhTXJHbGxHOU14cjRPRkJEQ0d1aGpCdC1PZm13Zk4zVVFIaTM4WWdodFhnWEduaVAyRVRCUlRfcEJnNDdqc3pGNE5uSElZbU1CNm5QUGY5bldtTUcwTg?oc=5",
-      "source": "东方财富",
-      "company": "贵州茅台",
-      "code": "600519.SH",
-      "pubDate": "2026-08-14T23:53:51.000Z",
-      "pubRaw": "Fri, 14 Aug 2026 23:53:51 GMT",
-      "category": "其他",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 3,
-      "sourceCount": 1,
-      "heat": 0.047
-    },
-    {
       "title": "长鑫科技市值今日超越腾讯控股",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lcTY2bEhjUlF2amhGbVQ4SWhCa1pPNGFJYzhDN3N2XzNtNEh6ZEFEa3FoZTlEWnNXdlpUb3B6djRNaFVOMVh3djNGeG9hdmhoRGNUY2NtTUhaSnBSSnhVcA?oc=5",
       "source": "东方财富",
@@ -6467,7 +6400,52 @@
       "alertWords": [],
       "sourceWeight": 3,
       "sourceCount": 1,
-      "heat": 0.047
+      "heat": 0.046
+    },
+    {
+      "title": "【图解财报】腾讯控股中报盈利1141.15亿人民币，同比增加10.31%",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DU1BPc1dsRk1pOC16RnhMWXNScTExZ2ZUdWpUeUJjNG9GTDRid1FFVGFGU1dleGtONGpfNlV6bnRGVXVGak5td2Y1eWlIT1JnUi1QTEZnYzdKd0paZXhyNA?oc=5",
+      "source": "东方财富",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-08-12T07:00:00.000Z",
+      "pubRaw": "Wed, 12 Aug 2026 07:00:00 GMT",
+      "category": "业绩",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.046
+    },
+    {
+      "title": "一图展望丨腾讯Q2财报在即，主业保持稳健，AI叙事能否带股价破局？",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15Y3RabnVsamVUMXJLeVg3WnlwZEI1VTBUVTRMRnVjbjFSQkplWDl4eVZfbk1HTlQyVDZ0UzhNendKcXFZbWpleXJlZW5SOG9pT1BGenFRenB5a29PYUJnQg?oc=5",
+      "source": "东方财富",
+      "company": "腾讯控股",
+      "code": "00700.HK",
+      "pubDate": "2026-08-11T07:00:00.000Z",
+      "pubRaw": "Tue, 11 Aug 2026 07:00:00 GMT",
+      "category": "业绩",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.046
+    },
+    {
+      "title": "五粮液渠道价一箱上涨近百元",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xYzZwZG5PUjFpOWYxNXJlRmN2SjJUSWFSSWRHeTdXZW4wY2Z6MmJpZ3VzbDdZMUcweUs1YWp4RjBFbE1XY2gtSlBLaldxMGtXeHFaYmNBaUpfV1VvV2hIT3QxUXBxdw?oc=5",
+      "source": "东方财富",
+      "company": "五粮液",
+      "code": "000858.SZ",
+      "pubDate": "2026-08-06T07:00:00.000Z",
+      "pubRaw": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 3,
+      "sourceCount": 1,
+      "heat": 0.044
     },
     {
       "title": "段永平减持泡泡玛特，持股比例降至5.55%，两周前称“十年内大概率不卖”",
@@ -6877,6 +6855,21 @@
       "heat": 0.02
     },
     {
+      "title": "泸州老窖“定制酒”龙凤鸾礼盒：多重优惠后158元起",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GUUZjZkR0eC1GWHNrMndYRE1hM2dESjUwVTU4ODMzd3VtaWltV09wdVRmSG8tSHB2Zkt1d0F6b0NYQ3VITnhod3VrcmdlazdkSkJibEhBWDE?oc=5",
+      "source": "驱动之家",
+      "company": "泸州老窖",
+      "code": "000568.SZ",
+      "pubDate": "2026-09-09T07:00:00.000Z",
+      "pubRaw": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "其他",
+      "alert": null,
+      "alertWords": [],
+      "sourceWeight": 1,
+      "sourceCount": 1,
+      "heat": 0.019
+    },
+    {
       "title": "一瓶28度高光，读懂泸州老窖的产品金字塔",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11MDdXelN2SWNwcUVHOFpScmJFUnZ1ZnhKLVhtVGM3TTltWnVGSlB2Q19jbnRLM2ZET1VHN0Q0V09qcTRSX2tXYkw4RnZkSjhRanlR?oc=5",
       "source": "电子工程专辑EE Times China",
@@ -6930,21 +6923,6 @@
       "pubDate": "2026-08-26T07:00:00.000Z",
       "pubRaw": "Wed, 26 Aug 2026 07:00:00 GMT",
       "category": "业绩",
-      "alert": null,
-      "alertWords": [],
-      "sourceWeight": 1,
-      "sourceCount": 1,
-      "heat": 0.017
-    },
-    {
-      "title": "拼多多二季度净利下滑12%，管理层谈即时零售：与核心业务协同作用有限 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlU3JxOGpmWVhzaG1ESUh2VlBQTVd3QVpxRTFjVmFJS1M2dVZGU0ZCU28wbUotSmd2Vzl5TVYzam94b21qNVVtQkdKbDVrTkJGNFFQcDZWbF83VFZLelljUQ?oc=5",
-      "source": "Google",
-      "company": "拼多多",
-      "code": "PDD",
-      "pubDate": "2026-08-25T07:00:00.000Z",
-      "pubRaw": "Tue, 25 Aug 2026 07:00:00 GMT",
-      "category": "行业",
       "alert": null,
       "alertWords": [],
       "sourceWeight": 1,
